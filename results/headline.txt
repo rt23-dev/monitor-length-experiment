@@ -1,0 +1,28 @@
+
+AS REGISTERED: pooled threshold, product bootstrap, 2 repeats [sim_registered_bootstrap.json, pooled/product, 200 sims]
+  medium coverage 0.990-0.995, at zero effect 0.995 | false 'raises' 0.005 | power 'raises' 1x 0.01, 2x 0.05, 3x 0.21 | 80% power at more than 3x (+1.2 pp) | null -> none 0.00 | 'none' at 2x 0.01 | S3 half-width 28 pp, within 15: 0.00 | S1 power 2x 0.35, S4 power 1.5x -
+
+Only the interval fixed [sim_plan_2reps.json, pooled/twoway, 700 sims]
+  low    coverage 0.941-0.959, at zero effect 0.957 | false 'raises' 0.016 | power 'raises' 1x 0.02, 1.5x 0.14, 2x 0.33, 2.5x 0.55, 3x 0.68 | 80% power at more than 3x (+1.1 pp) | null -> none 0.28 | 'none' at 2x 0.15 | S3 half-width 18 pp, within 15: 0.01 | S1 power 2x 0.62, S4 power 1.5x 0.78
+  medium coverage 0.921-0.944, at zero effect 0.944 | false 'raises' 0.017 | power 'raises' 1x 0.02, 1.5x 0.14, 2x 0.24, 2.5x 0.46, 3x 0.57 | 80% power at more than 3x (+1.2 pp) | null -> none 0.19 | 'none' at 2x 0.13 | S3 half-width 20 pp, within 15: 0.03 | S1 power 2x 0.60, S4 power 1.5x 0.61
+  high   coverage 0.863-0.963, at zero effect 0.963 | false 'raises' 0.014 | power 'raises' 1x 0.01, 1.5x 0.07, 2x 0.21, 2.5x 0.29, 3x 0.43 | 80% power at more than 3x (+1.3 pp) | null -> none 0.13 | 'none' at 2x 0.07 | S3 half-width 22 pp, within 15: 0.06 | S1 power 2x 0.56, S4 power 1.5x 0.55
+
+Interval + solo threshold, 2 repeats [sim_plan_2reps.json, solo/twoway, 700 sims]
+  low    coverage 0.933-0.957, at zero effect 0.957 | false 'raises' 0.017 | power 'raises' 1x 0.02, 1.5x 0.18, 2x 0.45, 2.5x 0.71, 3x 0.88 | 80% power at 2.8x = +1.8 pp | null -> none 0.28 | 'none' at 2x 0.05 | S3 half-width 18 pp, within 15: 0.01 | S1 power 2x 0.76, S4 power 1.5x 0.78
+  medium coverage 0.920-0.951, at zero effect 0.951 | false 'raises' 0.016 | power 'raises' 1x 0.02, 1.5x 0.16, 2x 0.34, 2.5x 0.62, 3x 0.77 | 80% power at more than 3x (+2.2 pp) | null -> none 0.17 | 'none' at 2x 0.05 | S3 half-width 20 pp, within 15: 0.03 | S1 power 2x 0.73, S4 power 1.5x 0.61
+  high   coverage 0.903-0.967, at zero effect 0.967 | false 'raises' 0.014 | power 'raises' 1x 0.01, 1.5x 0.07, 2x 0.28, 2.5x 0.47, 3x 0.64 | 80% power at more than 3x (+2.4 pp) | null -> none 0.11 | 'none' at 2x 0.05 | S3 half-width 22 pp, within 15: 0.07 | S1 power 2x 0.75, S4 power 1.5x 0.55
+
+PROPOSED: interval + solo threshold + 4 repeats [sim_4reps.json, solo/twoway, 700 sims]
+  low    coverage 0.943-0.953, at zero effect 0.944 | false 'raises' 0.023 | power 'raises' 1x 0.02, 1.5x 0.33, 2x 0.77, 2.5x 0.93, 3x 1.00 | 80% power at 2.1x = +1.1 pp | null -> none 0.77 | 'none' at 2x 0.05 | S3 half-width 13 pp, within 15: 0.23 | S1 power 2x 0.96, S4 power 1.5x 0.96
+  medium coverage 0.927-0.964, at zero effect 0.964 | false 'raises' 0.011 | power 'raises' 1x 0.01, 1.5x 0.18, 2x 0.57, 2.5x 0.83, 3x 0.95 | 80% power at 2.4x = +1.6 pp | null -> none 0.51 | 'none' at 2x 0.09 | S3 half-width 16 pp, within 15: 0.12 | S1 power 2x 0.95, S4 power 1.5x 0.78
+  high   coverage 0.907-0.970, at zero effect 0.970 | false 'raises' 0.014 | power 'raises' 1x 0.01, 1.5x 0.14, 2x 0.45, 2.5x 0.69, 3x 0.88 | 80% power at 2.8x = +2.0 pp | null -> none 0.38 | 'none' at 2x 0.10 | S3 half-width 18 pp, within 15: 0.12 | S1 power 2x 0.93, S4 power 1.5x 0.73
+
+6 repeats [sim_6reps.json, solo/twoway, 400 sims]
+  low    coverage 0.932-0.955, at zero effect 0.955 | false 'raises' 0.020 | power 'raises' 1x 0.02, 2x 0.86 | 80% power at 1.9x = +0.9 pp | null -> none 0.94 | 'none' at 2x 0.07 | S3 half-width 11 pp, within 15: 0.49 | S1 power 2x 0.99, S4 power 1.5x -
+  medium coverage 0.950-0.955, at zero effect 0.955 | false 'raises' 0.015 | power 'raises' 1x 0.01, 2x 0.70 | 80% power at more than 2x (+1.1 pp) | null -> none 0.69 | 'none' at 2x 0.09 | S3 half-width 14 pp, within 15: 0.22 | S1 power 2x 0.99, S4 power 1.5x -
+  high   coverage 0.915-0.970, at zero effect 0.970 | false 'raises' 0.005 | power 'raises' 1x 0.01, 2x 0.54 | 80% power at more than 2x (+1.1 pp) | null -> none 0.45 | 'none' at 2x 0.11 | S3 half-width 17 pp, within 15: 0.17 | S1 power 2x 0.97, S4 power 1.5x -
+
+Rejected: skew-corrected, 4 repeats [sim_4reps.json, solo/twoway-t, 700 sims]
+  low    coverage 0.927-0.936, at zero effect 0.927 | false 'raises' 0.027 | power 'raises' 1x 0.03, 1.5x 0.37, 2x 0.80, 2.5x 0.94, 3x 1.00 | 80% power at 2.0x = +1.1 pp | null -> none 0.75 | 'none' at 2x 0.05 | S3 half-width 13 pp, within 15: 0.23 | S1 power 2x 0.97, S4 power 1.5x 0.96
+  medium coverage 0.901-0.933, at zero effect 0.901 | false 'raises' 0.036 | power 'raises' 1x 0.04, 1.5x 0.26, 2x 0.68, 2.5x 0.87, 3x 0.97 | 80% power at 2.3x = +1.4 pp | null -> none 0.46 | 'none' at 2x 0.08 | S3 half-width 16 pp, within 15: 0.12 | S1 power 2x 0.98, S4 power 1.5x 0.80
+  high   coverage 0.884-0.931, at zero effect 0.884 | false 'raises' 0.046 | power 'raises' 1x 0.05, 1.5x 0.28, 2x 0.57, 2.5x 0.81, 3x 0.93 | 80% power at 2.5x = +1.7 pp | null -> none 0.28 | 'none' at 2x 0.08 | S3 half-width 18 pp, within 15: 0.12 | S1 power 2x 0.97, S4 power 1.5x 0.73
