@@ -43,11 +43,11 @@ def holm(p):
     return out
 
 def verdict(est, lo, hi, flags):
-    """PLAN.md section 8 as registered. Rates are fractions."""
+    """PLAN.md section 8 with the amended verdict name. Rates are fractions."""
     if flags < 10: return "cannot tell"
     if lo > 0 and est >= 0.005: return "raises"
     if hi < 0 and est <= -0.005: return "lowers"
-    if lo > -0.01 and hi < 0.01: return "no meaningful effect"
+    if lo > -0.01 and hi < 0.01: return "no doubling"
     return "cannot tell"
 
 # --- Proposed replacement for the product bootstrap: two-way cluster-robust interval (tasks and runs) ---

@@ -20,7 +20,6 @@ def delta_for(ratio, s):
 
 def world(rng, T, reps, c, delta, grid):
     su, si, sv = CLUST[c]; u = rng.normal(0, su, T); ia, ib = rng.normal(0, si, T), rng.normal(0, si, T); S = T // 5
-    out = {}
     na = rng.choice(COUNTS, (T, reps)); nb = rng.choice(COUNTS, (T, reps))
     run_a = np.arange(T * reps).reshape(T, reps); run_b = np.empty((T, reps), int); pos = np.empty((T, reps), int)
     for r in range(reps):

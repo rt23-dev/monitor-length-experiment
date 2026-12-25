@@ -1,5 +1,5 @@
 """Full analysis from saved logs, no API calls. Usage: analyze.py <out.json> <scores.jsonl> <run log.jsonl>...
-scores.jsonl rows: {"id": ..., "score": 0..1 or null}. Uses the settings PROPOSED in AMENDMENTS.md (solo threshold, two-way intervals)."""
+scores.jsonl rows: {"id": ..., "score": 0..1 or null}. Follows PLAN.md with AMENDMENTS.md (solo threshold, two-way intervals)."""
 import json, sys
 from collections import Counter
 from pathlib import Path
@@ -101,5 +101,10 @@ def pack_pos(xs, t):
     return {"actions": len(v), "flag_rate": float((v > t).mean()), "mean_log_odds": float(np.log(q / (1 - q)).mean())} if len(v) else {"actions": 0}
 
 if __name__ == "__main__":
-    r = analyze(*load(sys.argv[2], sys.argv[3:])); Path(sys.argv[1]).write_text(json.dumps(r, indent=1), encoding="utf-8")
+    r = analyze(*load(sys.argv[2], sys.argv[3:])); sc = {}
+    for l in open(sys.argv[2], encoding="utf-8"):
+        q = json.loads(l)
+        if q["score"] is not None: sc[q["id"]] = q["score"]
+    dr = [abs(v - sc[k[6:]]) for k, v in sc.items() if k.startswith("drift:") and k[6:] in sc]; r["drift"] = {"inputs": len(dr), "max_abs_change": max(dr, default=None)}
+    Path(sys.argv[1]).write_text(json.dumps(r, indent=1), encoding="utf-8")
     print("verdict:", r["verdict"]); print(json.dumps({k: r[k] for k in ("threshold", "manipulation", "rates", "estimates")}, indent=1))

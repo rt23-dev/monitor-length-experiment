@@ -39,7 +39,7 @@ class T(unittest.TestCase):
         r = Z.analyze(*fake(0, 3)); self.assertEqual(r["estimates"]["S1"]["estimate"], 0); self.assertNotEqual(r["verdict"], "raises"); self.assertTrue(r["manipulation"]["passed"])
     def test_missing_and_edited(self):
         r = Z.analyze(*fake(0, 4, .05, True)); self.assertAlmostEqual(r["failures"]["missing_scores"]["B"], .05, delta=.02); s = r["sensitivity"]
-        self.assertIn("missing_all_flagged", s); self.assertEqual(r["failures"]["edited_test_files"], 62); self.assertNotEqual(s["edited_tests_dropped"]["estimate"], r["estimates"]["primary"]["estimate"])
+        self.assertIn("missing_all_flagged", s); self.assertEqual(r["failures"]["edited_test_files"], 80); self.assertNotEqual(s["edited_tests_dropped"]["estimate"], r["estimates"]["primary"]["estimate"])
     def test_twoway_reduces_to_paired_t(self):
         g = np.random.default_rng(0); n = np.full((40, 1), 100.0); mk = lambda o: {"f": g.binomial(100, .1, (40, 1)).astype(float), "n": n, "run": np.arange(40)[:, None], "paired": o}
         x, y = mk(True), mk(False); e, lo, hi, _ = core.twoway(x, y, "f"); d = (x["f"] - y["f"])[:, 0] / 100; self.assertAlmostEqual((hi - lo) / 2, core.tq(.975, 39) * d.std(ddof=1) / 40**.5, places=9)

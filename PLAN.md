@@ -2,6 +2,8 @@
 
 Registered 2026-12-25, before any main run and before any monitor score or flag rate was seen. Later changes go in `AMENDMENTS.md` with date and reason.
 
+**Amended 2026-12-25, before any main run. Where this text and `AMENDMENTS.md` differ, `AMENDMENTS.md` applies.** The text below is unchanged.
+
 ## 1. What was known beforehand
 
 - **Pilots (this project):** action counts, pass/fail and transcripts from 40 single-task runs and 8 five-task sessions, on 10 tasks excluded here. Six monitor calls checked the output format with a draft question. No score value or flag rate was looked at.

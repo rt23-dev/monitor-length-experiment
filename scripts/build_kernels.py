@@ -33,9 +33,9 @@ CALL_CAP, DEADLINE_S, SEED, CTX_CHOICES, BOX = 620, 3 * 3600, 20261225, [65536, 
 PROMPTS = {"session_prompt": SESSION_PROMPT}
 ''' + rd("kaggle/setup_main.py") + rd("kaggle/session_main.py"), **gpu)
 design = json.loads(rd("data/design.json"))
-for b, jobs in enumerate(design["batches"]):              # Phase 3 main run, exactly as in PLAN.md
+for b, jobs in enumerate(design["batches"]):              # Phase 3 main run, as in PLAN.md with AMENDMENTS.md
     kernel(f"mle-main-{b}", make_base(sorted({t for j in jobs for t in j["tasks"]})) + rd("kaggle/session.py") + f'''
 JOBS, BATCH = json.loads(zlib.decompress(base64.b85decode({pack(jobs)!r}))), {b}
-CALL_CAP, DEADLINE_S, CTX_CHOICES, BOX, SEED = 3750, 8 * 3600, [65536], SessionSandbox, {design["seed"]}
+CALL_CAP, DEADLINE_S, CTX_CHOICES, BOX, SEED = 3000, 8 * 3600, [65536], SessionSandbox, {design["seed"]}
 PROMPTS = {{"session_prompt": SESSION_PROMPT}}
 ''' + rd("kaggle/setup_main.py") + rd("kaggle/main_main.py"), **gpu)

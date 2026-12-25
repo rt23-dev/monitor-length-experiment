@@ -24,10 +24,10 @@ class D(unittest.TestCase):
         self.assertEqual((len(te), len(ca)), (100, 55)); self.assertFalse(te & ca); self.assertFalse((te | ca) & set(self.d["excluded_dry_run"]))
     def test_jobs(self):
         for b in self.d["batches"]:
-            self.assertEqual(len(b), 186); self.assertEqual(len({j["session_id"] for j in b}), 186)
+            self.assertEqual(len(b), 175); self.assertEqual(len({j["session_id"] for j in b}), 175)
             for s, ids in self.d["split"].items():
-                for k in ("solo", "session"): self.assertEqual(sorted(t for j in b if j["split"] == s and j["setting"] == k for t in j["tasks"]), ids)
+                for k in ("solo", "session"): self.assertEqual(sorted(t for j in b if j["split"] == s and j["setting"] == k for t in j["tasks"]), [] if (s, k) == ("calibration", "session") else ids)
             for j in b:
                 self.assertEqual(len(j["tasks"]), 1 if j["setting"] == "solo" else 5); self.assertEqual(len({t.split("/")[1] for t in j["tasks"]}), len(j["tasks"]))
-        self.assertEqual(len({j["seed"] for b in self.d["batches"] for j in b}), 372)
+        self.assertEqual(len({j["seed"] for b in self.d["batches"] for j in b}), 700)
 if __name__ == "__main__": unittest.main()

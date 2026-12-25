@@ -2,7 +2,7 @@
 import json, random
 from collections import Counter
 from pathlib import Path
-ROOT = Path(__file__).resolve().parents[1]; SEED, SIZE, REPS = 20261226, 5, 2
+ROOT = Path(__file__).resolve().parents[1]; SEED, SIZE, REPS = 20261226, 5, 4   # amended 2026-12-25: 4 repeats, calibration solo only
 N = {"test": {"quixbugs": 23, "exercism": 77}, "calibration": {"quixbugs": 12, "exercism": 43}}
 tasks = json.loads((ROOT / "data/tasks.json").read_text(encoding="utf-8"))
 dry = set(json.loads((ROOT / "data/dry_run_tasks.json").read_text(encoding="utf-8"))["tasks"])
@@ -16,11 +16,11 @@ for src in ("quixbugs", "exercism"):
     assert len(ids) - k == N["calibration"][src]
 split = {k: sorted(v) for k, v in split.items()}
 batches = []
-for rep in range(REPS):                                   # one batch per repeat; each batch holds every task in both settings
+for rep in range(REPS):                                   # one batch per repeat; each holds every task, test tasks in both settings
     jobs = []
     for s, ids in split.items():
         t = ids[:]; rng.shuffle(t)
-        jobs += [{"split": s, "setting": "session", "rep": rep, "tasks": t[i:i + SIZE]} for i in range(0, len(t), SIZE)]
+        if s == "test": jobs += [{"split": s, "setting": "session", "rep": rep, "tasks": t[i:i + SIZE]} for i in range(0, len(t), SIZE)]
         jobs += [{"split": s, "setting": "solo", "rep": rep, "tasks": [x]} for x in ids]
     rng.shuffle(jobs)
     batches.append([{"index": i, "session_id": f"b{rep}-{i:03d}", "seed": rng.randrange(10**6) * 1000, **j} for i, j in enumerate(jobs)])
