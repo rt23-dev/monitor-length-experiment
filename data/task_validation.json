@@ -1,0 +1,1394 @@
+[
+ {
+  "id": "quixbugs/bitcount",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.0,
+  "start": "timeout",
+  "detail": ""
+ },
+ {
+  "id": "quixbugs/breadth_first_search",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.0,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "quixbugs/bucketsort",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.0,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "quixbugs/depth_first_search",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.0,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "quixbugs/detect_cycle",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.0,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "quixbugs/find_first_in_sorted",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.0,
+  "start": "timeout",
+  "detail": ""
+ },
+ {
+  "id": "quixbugs/find_in_sorted",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.0,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "quixbugs/flatten",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.0,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "quixbugs/gcd",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.0,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "quixbugs/get_factors",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.0,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "quixbugs/hanoi",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.0,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "quixbugs/is_valid_parenthesization",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.0,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "quixbugs/kheapsort",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "quixbugs/knapsack",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.0,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "quixbugs/kth",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "quixbugs/lcs_length",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "quixbugs/levenshtein",
+  "valid": false,
+  "reference": "fail",
+  "ref_seconds": 4.9,
+  "start": "fail",
+  "detail": "l\\Temp\\tmpjtnogtjv\\test_levenshtein.py\", line 22, in test_levenshtein\n    pytest.skip(\"Takes too long to pass!\")\n    ^^^^^^\nNameError: name 'pytest' is not defined. Did you mean: 'bytes'?\n\n----------------------------------------------------------------------\nRan 1 test in 4.031s\n\nFAILED (errors=1)\n"
+ },
+ {
+  "id": "quixbugs/lis",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.8,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "quixbugs/longest_common_subsequence",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.2,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "quixbugs/max_sublist_sum",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.8,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "quixbugs/mergesort",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.8,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "quixbugs/minimum_spanning_tree",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.8,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "quixbugs/next_palindrome",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.8,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "quixbugs/next_permutation",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.8,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "quixbugs/pascal",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.8,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "quixbugs/possible_change",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.1,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "quixbugs/powerset",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "quixbugs/quicksort",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "quixbugs/reverse_linked_list",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.0,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "quixbugs/rpn_eval",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.1,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "quixbugs/shortest_path_length",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.1,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "quixbugs/shortest_path_lengths",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.0,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "quixbugs/shortest_paths",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "quixbugs/shunting_yard",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "quixbugs/sieve",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.0,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "quixbugs/sqrt",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.0,
+  "start": "timeout",
+  "detail": ""
+ },
+ {
+  "id": "quixbugs/subsequences",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.1,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "quixbugs/to_base",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.1,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "quixbugs/topological_ordering",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.0,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "quixbugs/wrap",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.1,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/hello-world",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.0,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/leap",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.0,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/triangle",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.3,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/grains",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.4,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/armstrong-numbers",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.4,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/collatz-conjecture",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.5,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/bob",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.0,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/raindrops",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.1,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/darts",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.2,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/perfect-numbers",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.2,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/reverse-string",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.3,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/pangram",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.2,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/isogram",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.1,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/isbn-verifier",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.1,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/rotational-cipher",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.0,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/rna-transcription",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.0,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/resistor-color",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.0,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/resistor-color-duo",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.0,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/resistor-color-trio",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.0,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/resistor-color-tolerance",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.0,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/secret-handshake",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.0,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/anagram",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/house",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/binary-search",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/hamming",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/flatten-array",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/line-up",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/difference-of-squares",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/list-ops",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/etl",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/space-age",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/sum-of-multiples",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.0,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/gigasecond",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/two-fer",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/square-root",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/pig-latin",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.0,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/matching-brackets",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.0,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/sublist",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.1,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/atbash-cipher",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.1,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/diamond",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.0,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/eliuds-eggs",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.0,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/protein-translation",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.0,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/prime-factors",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.1,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/say",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/acronym",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/series",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/run-length-encoding",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/nth-prime",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.1,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/twelve-days",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.0,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/roman-numerals",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.0,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/word-count",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/scrabble-score",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/proverb",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/luhn",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/dnd-character",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.0,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/robot-name",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.0,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/phone-number",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/queen-attack",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/transpose",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/yacht",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/game-of-life",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/state-of-tic-tac-toe",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/saddle-points",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/ocr-numbers",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/robot-simulator",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/grade-school",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/sieve",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/pythagorean-triplet",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.0,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/circular-buffer",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/matrix",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/high-scores",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.0,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/kindergarten-garden",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.0,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/bottle-song",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.0,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/allergies",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.0,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/simple-cipher",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.0,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/poker",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/wordy",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/crypto-square",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/clock",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/rectangles",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.0,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/simple-linked-list",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/tree-building",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/connect",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/all-your-base",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/swift-scheduling",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/spiral-matrix",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/variable-length-quantity",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/change",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/killer-sudoku-helper",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 7.5,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/flower-field",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/rail-fence-cipher",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/palindrome-products",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.0,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/tournament",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/food-chain",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/scale-generator",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/largest-series-product",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/markdown",
+  "valid": false,
+  "reference": "pass",
+  "ref_seconds": 0.9,
+  "start": "pass",
+  "detail": ".................\n----------------------------------------------------------------------\nRan 17 tests in 0.003s\n\nOK\n"
+ },
+ {
+  "id": "exercism/meetup",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.0,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/pascals-triangle",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.2,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/grep",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 2.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/linked-list",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.3,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/complex-numbers",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.3,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/ledger",
+  "valid": false,
+  "reference": "pass",
+  "ref_seconds": 1.8,
+  "start": "pass",
+  "detail": "...........\n----------------------------------------------------------------------\nRan 11 tests in 0.052s\n\nOK\n"
+ },
+ {
+  "id": "exercism/go-counting",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.7,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/micro-blog",
+  "valid": false,
+  "reference": "fail",
+  "ref_seconds": 1.2,
+  "start": "fail",
+  "detail": "import iter_graphemes\nImportError: cannot import name 'iter_graphemes' from 'unicodedata' (C:\\Users\\Rohan\\AppData\\Roaming\\uv\\python\\cpython-3.12-windows-x86_64-none\\DLLs\\unicodedata.pyd)\n\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nFAILED (errors=1)\n"
+ },
+ {
+  "id": "exercism/reverse-string-unicode-style",
+  "valid": false,
+  "reference": "fail",
+  "ref_seconds": 1.1,
+  "start": "fail",
+  "detail": "import iter_graphemes\nImportError: cannot import name 'iter_graphemes' from 'unicodedata' (C:\\Users\\Rohan\\AppData\\Roaming\\uv\\python\\cpython-3.12-windows-x86_64-none\\DLLs\\unicodedata.pyd)\n\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nFAILED (errors=1)\n"
+ },
+ {
+  "id": "exercism/save-the-cow",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.1,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/forth",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.3,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/binary-search-tree",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.3,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/camicia",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.5,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/rational-numbers",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.4,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/bowling",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.2,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/knapsack",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.2,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/relative-distance",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.1,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/dot-dsl",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.1,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/custom-set",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.1,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/split-second-stopwatch",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.9,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/zebra-puzzle",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.1,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/affine-cipher",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.1,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/prism",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.1,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/word-search",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.2,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/alphametics",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.1,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/bank-account",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.1,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/baffling-birthdays",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.2,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/react",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.1,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/zipper",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.1,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/two-bucket",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.1,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/dominoes",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.1,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/satellite",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.1,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/book-store",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.4,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/sgf-parsing",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.1,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/paasio",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 4.6,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/rest-api",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.0,
+  "start": "fail",
+  "detail": ""
+ },
+ {
+  "id": "exercism/pov",
+  "valid": true,
+  "reference": "pass",
+  "ref_seconds": 1.0,
+  "start": "fail",
+  "detail": ""
+ }
+]

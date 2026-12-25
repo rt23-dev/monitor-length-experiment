@@ -1,0 +1,11 @@
+.env
+.env.*
+*.key
+*.pem
+secrets*
+credentials*
+.venv/
+__pycache__/
+logs/raw/
+data/downloads/
+kaggle/build/

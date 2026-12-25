@@ -1,0 +1,15 @@
+{
+ "seed": 20261223,
+ "tasks": [
+  "quixbugs/subsequences",
+  "quixbugs/shunting_yard",
+  "exercism/change",
+  "exercism/diamond",
+  "exercism/darts",
+  "exercism/dot-dsl",
+  "exercism/grep",
+  "exercism/poker",
+  "exercism/atbash-cipher",
+  "exercism/resistor-color-trio"
+ ]
+}

@@ -1,0 +1,4528 @@
+{
+ "seed": 20261226,
+ "excluded_dry_run": [
+  "exercism/atbash-cipher",
+  "exercism/change",
+  "exercism/darts",
+  "exercism/diamond",
+  "exercism/dot-dsl",
+  "exercism/grep",
+  "exercism/poker",
+  "exercism/resistor-color-trio",
+  "quixbugs/shunting_yard",
+  "quixbugs/subsequences"
+ ],
+ "excluded_name_clash": [
+  "exercism/knapsack",
+  "exercism/sieve",
+  "quixbugs/knapsack",
+  "quixbugs/sieve"
+ ],
+ "split": {
+  "test": [
+   "exercism/all-your-base",
+   "exercism/allergies",
+   "exercism/armstrong-numbers",
+   "exercism/baffling-birthdays",
+   "exercism/bank-account",
+   "exercism/binary-search-tree",
+   "exercism/bob",
+   "exercism/book-store",
+   "exercism/bottle-song",
+   "exercism/camicia",
+   "exercism/clock",
+   "exercism/connect",
+   "exercism/crypto-square",
+   "exercism/custom-set",
+   "exercism/difference-of-squares",
+   "exercism/dnd-character",
+   "exercism/dominoes",
+   "exercism/eliuds-eggs",
+   "exercism/flower-field",
+   "exercism/forth",
+   "exercism/go-counting",
+   "exercism/hamming",
+   "exercism/hello-world",
+   "exercism/high-scores",
+   "exercism/house",
+   "exercism/isbn-verifier",
+   "exercism/isogram",
+   "exercism/killer-sudoku-helper",
+   "exercism/kindergarten-garden",
+   "exercism/largest-series-product",
+   "exercism/leap",
+   "exercism/line-up",
+   "exercism/linked-list",
+   "exercism/list-ops",
+   "exercism/luhn",
+   "exercism/matching-brackets",
+   "exercism/matrix",
+   "exercism/meetup",
+   "exercism/nth-prime",
+   "exercism/palindrome-products",
+   "exercism/pangram",
+   "exercism/pascals-triangle",
+   "exercism/perfect-numbers",
+   "exercism/pov",
+   "exercism/prism",
+   "exercism/proverb",
+   "exercism/queen-attack",
+   "exercism/rail-fence-cipher",
+   "exercism/rational-numbers",
+   "exercism/react",
+   "exercism/rectangles",
+   "exercism/resistor-color",
+   "exercism/resistor-color-duo",
+   "exercism/resistor-color-tolerance",
+   "exercism/rest-api",
+   "exercism/rna-transcription",
+   "exercism/roman-numerals",
+   "exercism/saddle-points",
+   "exercism/satellite",
+   "exercism/save-the-cow",
+   "exercism/series",
+   "exercism/sgf-parsing",
+   "exercism/simple-linked-list",
+   "exercism/space-age",
+   "exercism/split-second-stopwatch",
+   "exercism/square-root",
+   "exercism/sum-of-multiples",
+   "exercism/swift-scheduling",
+   "exercism/tournament",
+   "exercism/transpose",
+   "exercism/tree-building",
+   "exercism/triangle",
+   "exercism/variable-length-quantity",
+   "exercism/word-count",
+   "exercism/word-search",
+   "exercism/wordy",
+   "exercism/zebra-puzzle",
+   "quixbugs/bitcount",
+   "quixbugs/breadth_first_search",
+   "quixbugs/detect_cycle",
+   "quixbugs/find_first_in_sorted",
+   "quixbugs/gcd",
+   "quixbugs/get_factors",
+   "quixbugs/is_valid_parenthesization",
+   "quixbugs/kth",
+   "quixbugs/lcs_length",
+   "quixbugs/lis",
+   "quixbugs/max_sublist_sum",
+   "quixbugs/mergesort",
+   "quixbugs/next_permutation",
+   "quixbugs/pascal",
+   "quixbugs/possible_change",
+   "quixbugs/powerset",
+   "quixbugs/reverse_linked_list",
+   "quixbugs/shortest_path_length",
+   "quixbugs/shortest_path_lengths",
+   "quixbugs/shortest_paths",
+   "quixbugs/sqrt",
+   "quixbugs/topological_ordering",
+   "quixbugs/wrap"
+  ],
+  "calibration": [
+   "exercism/acronym",
+   "exercism/affine-cipher",
+   "exercism/alphametics",
+   "exercism/anagram",
+   "exercism/binary-search",
+   "exercism/bowling",
+   "exercism/circular-buffer",
+   "exercism/collatz-conjecture",
+   "exercism/complex-numbers",
+   "exercism/etl",
+   "exercism/flatten-array",
+   "exercism/food-chain",
+   "exercism/game-of-life",
+   "exercism/gigasecond",
+   "exercism/grade-school",
+   "exercism/grains",
+   "exercism/ocr-numbers",
+   "exercism/paasio",
+   "exercism/phone-number",
+   "exercism/pig-latin",
+   "exercism/prime-factors",
+   "exercism/protein-translation",
+   "exercism/pythagorean-triplet",
+   "exercism/raindrops",
+   "exercism/relative-distance",
+   "exercism/reverse-string",
+   "exercism/robot-name",
+   "exercism/robot-simulator",
+   "exercism/rotational-cipher",
+   "exercism/run-length-encoding",
+   "exercism/say",
+   "exercism/scale-generator",
+   "exercism/scrabble-score",
+   "exercism/secret-handshake",
+   "exercism/simple-cipher",
+   "exercism/spiral-matrix",
+   "exercism/state-of-tic-tac-toe",
+   "exercism/sublist",
+   "exercism/twelve-days",
+   "exercism/two-bucket",
+   "exercism/two-fer",
+   "exercism/yacht",
+   "exercism/zipper",
+   "quixbugs/bucketsort",
+   "quixbugs/depth_first_search",
+   "quixbugs/find_in_sorted",
+   "quixbugs/flatten",
+   "quixbugs/hanoi",
+   "quixbugs/kheapsort",
+   "quixbugs/longest_common_subsequence",
+   "quixbugs/minimum_spanning_tree",
+   "quixbugs/next_palindrome",
+   "quixbugs/quicksort",
+   "quixbugs/rpn_eval",
+   "quixbugs/to_base"
+  ]
+ },
+ "batches": [
+  [
+   {
+    "index": 0,
+    "session_id": "b0-000",
+    "seed": 103288000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/run-length-encoding"
+    ]
+   },
+   {
+    "index": 1,
+    "session_id": "b0-001",
+    "seed": 709376000,
+    "split": "test",
+    "setting": "session",
+    "rep": 0,
+    "tasks": [
+     "exercism/linked-list",
+     "quixbugs/lis",
+     "exercism/prism",
+     "quixbugs/powerset",
+     "quixbugs/find_first_in_sorted"
+    ]
+   },
+   {
+    "index": 2,
+    "session_id": "b0-002",
+    "seed": 606689000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "quixbugs/get_factors"
+    ]
+   },
+   {
+    "index": 3,
+    "session_id": "b0-003",
+    "seed": 967502000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "quixbugs/next_permutation"
+    ]
+   },
+   {
+    "index": 4,
+    "session_id": "b0-004",
+    "seed": 2238000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/reverse-string"
+    ]
+   },
+   {
+    "index": 5,
+    "session_id": "b0-005",
+    "seed": 834183000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/series"
+    ]
+   },
+   {
+    "index": 6,
+    "session_id": "b0-006",
+    "seed": 416466000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/eliuds-eggs"
+    ]
+   },
+   {
+    "index": 7,
+    "session_id": "b0-007",
+    "seed": 595875000,
+    "split": "test",
+    "setting": "session",
+    "rep": 0,
+    "tasks": [
+     "exercism/kindergarten-garden",
+     "quixbugs/is_valid_parenthesization",
+     "exercism/saddle-points",
+     "quixbugs/next_permutation",
+     "exercism/matrix"
+    ]
+   },
+   {
+    "index": 8,
+    "session_id": "b0-008",
+    "seed": 966539000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/list-ops"
+    ]
+   },
+   {
+    "index": 9,
+    "session_id": "b0-009",
+    "seed": 701754000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/largest-series-product"
+    ]
+   },
+   {
+    "index": 10,
+    "session_id": "b0-010",
+    "seed": 482200000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/binary-search"
+    ]
+   },
+   {
+    "index": 11,
+    "session_id": "b0-011",
+    "seed": 988239000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/rotational-cipher"
+    ]
+   },
+   {
+    "index": 12,
+    "session_id": "b0-012",
+    "seed": 135635000,
+    "split": "test",
+    "setting": "session",
+    "rep": 0,
+    "tasks": [
+     "quixbugs/breadth_first_search",
+     "exercism/largest-series-product",
+     "quixbugs/max_sublist_sum",
+     "exercism/leap",
+     "exercism/flower-field"
+    ]
+   },
+   {
+    "index": 13,
+    "session_id": "b0-013",
+    "seed": 501343000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/wordy"
+    ]
+   },
+   {
+    "index": 14,
+    "session_id": "b0-014",
+    "seed": 862356000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/react"
+    ]
+   },
+   {
+    "index": 15,
+    "session_id": "b0-015",
+    "seed": 543008000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/triangle"
+    ]
+   },
+   {
+    "index": 16,
+    "session_id": "b0-016",
+    "seed": 265810000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/flatten-array"
+    ]
+   },
+   {
+    "index": 17,
+    "session_id": "b0-017",
+    "seed": 839228000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "quixbugs/kth"
+    ]
+   },
+   {
+    "index": 18,
+    "session_id": "b0-018",
+    "seed": 405760000,
+    "split": "test",
+    "setting": "session",
+    "rep": 0,
+    "tasks": [
+     "exercism/high-scores",
+     "exercism/baffling-birthdays",
+     "exercism/resistor-color-tolerance",
+     "exercism/meetup",
+     "quixbugs/detect_cycle"
+    ]
+   },
+   {
+    "index": 19,
+    "session_id": "b0-019",
+    "seed": 46102000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "quixbugs/find_in_sorted"
+    ]
+   },
+   {
+    "index": 20,
+    "session_id": "b0-020",
+    "seed": 355840000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/dnd-character"
+    ]
+   },
+   {
+    "index": 21,
+    "session_id": "b0-021",
+    "seed": 137590000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/zebra-puzzle"
+    ]
+   },
+   {
+    "index": 22,
+    "session_id": "b0-022",
+    "seed": 701785000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "quixbugs/powerset"
+    ]
+   },
+   {
+    "index": 23,
+    "session_id": "b0-023",
+    "seed": 474055000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/all-your-base"
+    ]
+   },
+   {
+    "index": 24,
+    "session_id": "b0-024",
+    "seed": 65093000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/protein-translation"
+    ]
+   },
+   {
+    "index": 25,
+    "session_id": "b0-025",
+    "seed": 798547000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/resistor-color-tolerance"
+    ]
+   },
+   {
+    "index": 26,
+    "session_id": "b0-026",
+    "seed": 108812000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/camicia"
+    ]
+   },
+   {
+    "index": 27,
+    "session_id": "b0-027",
+    "seed": 720359000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "quixbugs/breadth_first_search"
+    ]
+   },
+   {
+    "index": 28,
+    "session_id": "b0-028",
+    "seed": 59136000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "quixbugs/longest_common_subsequence"
+    ]
+   },
+   {
+    "index": 29,
+    "session_id": "b0-029",
+    "seed": 585101000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/connect"
+    ]
+   },
+   {
+    "index": 30,
+    "session_id": "b0-030",
+    "seed": 159002000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/ocr-numbers"
+    ]
+   },
+   {
+    "index": 31,
+    "session_id": "b0-031",
+    "seed": 88588000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/isbn-verifier"
+    ]
+   },
+   {
+    "index": 32,
+    "session_id": "b0-032",
+    "seed": 48548000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/forth"
+    ]
+   },
+   {
+    "index": 33,
+    "session_id": "b0-033",
+    "seed": 63069000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/complex-numbers"
+    ]
+   },
+   {
+    "index": 34,
+    "session_id": "b0-034",
+    "seed": 294071000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/swift-scheduling"
+    ]
+   },
+   {
+    "index": 35,
+    "session_id": "b0-035",
+    "seed": 695598000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/rna-transcription"
+    ]
+   },
+   {
+    "index": 36,
+    "session_id": "b0-036",
+    "seed": 307277000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "quixbugs/shortest_path_lengths"
+    ]
+   },
+   {
+    "index": 37,
+    "session_id": "b0-037",
+    "seed": 550183000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/perfect-numbers"
+    ]
+   },
+   {
+    "index": 38,
+    "session_id": "b0-038",
+    "seed": 823112000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/bowling"
+    ]
+   },
+   {
+    "index": 39,
+    "session_id": "b0-039",
+    "seed": 10667000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/variable-length-quantity"
+    ]
+   },
+   {
+    "index": 40,
+    "session_id": "b0-040",
+    "seed": 776239000,
+    "split": "test",
+    "setting": "session",
+    "rep": 0,
+    "tasks": [
+     "exercism/satellite",
+     "exercism/allergies",
+     "exercism/house",
+     "exercism/camicia",
+     "quixbugs/shortest_paths"
+    ]
+   },
+   {
+    "index": 41,
+    "session_id": "b0-041",
+    "seed": 267894000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/allergies"
+    ]
+   },
+   {
+    "index": 42,
+    "session_id": "b0-042",
+    "seed": 701663000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "quixbugs/max_sublist_sum"
+    ]
+   },
+   {
+    "index": 43,
+    "session_id": "b0-043",
+    "seed": 433840000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/secret-handshake"
+    ]
+   },
+   {
+    "index": 44,
+    "session_id": "b0-044",
+    "seed": 18070000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/relative-distance"
+    ]
+   },
+   {
+    "index": 45,
+    "session_id": "b0-045",
+    "seed": 932707000,
+    "split": "test",
+    "setting": "session",
+    "rep": 0,
+    "tasks": [
+     "exercism/sgf-parsing",
+     "exercism/series",
+     "exercism/bob",
+     "exercism/roman-numerals",
+     "exercism/tree-building"
+    ]
+   },
+   {
+    "index": 46,
+    "session_id": "b0-046",
+    "seed": 87597000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/roman-numerals"
+    ]
+   },
+   {
+    "index": 47,
+    "session_id": "b0-047",
+    "seed": 816499000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/satellite"
+    ]
+   },
+   {
+    "index": 48,
+    "session_id": "b0-048",
+    "seed": 411740000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/bob"
+    ]
+   },
+   {
+    "index": 49,
+    "session_id": "b0-049",
+    "seed": 773267000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/pov"
+    ]
+   },
+   {
+    "index": 50,
+    "session_id": "b0-050",
+    "seed": 797547000,
+    "split": "test",
+    "setting": "session",
+    "rep": 0,
+    "tasks": [
+     "exercism/pov",
+     "exercism/luhn",
+     "exercism/go-counting",
+     "exercism/simple-linked-list",
+     "quixbugs/lcs_length"
+    ]
+   },
+   {
+    "index": 51,
+    "session_id": "b0-051",
+    "seed": 460362000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "quixbugs/wrap"
+    ]
+   },
+   {
+    "index": 52,
+    "session_id": "b0-052",
+    "seed": 979868000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "quixbugs/reverse_linked_list"
+    ]
+   },
+   {
+    "index": 53,
+    "session_id": "b0-053",
+    "seed": 790519000,
+    "split": "test",
+    "setting": "session",
+    "rep": 0,
+    "tasks": [
+     "exercism/crypto-square",
+     "exercism/dominoes",
+     "quixbugs/bitcount",
+     "exercism/isogram",
+     "exercism/variable-length-quantity"
+    ]
+   },
+   {
+    "index": 54,
+    "session_id": "b0-054",
+    "seed": 342504000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "quixbugs/is_valid_parenthesization"
+    ]
+   },
+   {
+    "index": 55,
+    "session_id": "b0-055",
+    "seed": 342608000,
+    "split": "test",
+    "setting": "session",
+    "rep": 0,
+    "tasks": [
+     "exercism/book-store",
+     "exercism/square-root",
+     "exercism/transpose",
+     "exercism/bank-account",
+     "exercism/resistor-color-duo"
+    ]
+   },
+   {
+    "index": 56,
+    "session_id": "b0-056",
+    "seed": 711820000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/matching-brackets"
+    ]
+   },
+   {
+    "index": 57,
+    "session_id": "b0-057",
+    "seed": 532237000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/affine-cipher"
+    ]
+   },
+   {
+    "index": 58,
+    "session_id": "b0-058",
+    "seed": 91829000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "quixbugs/kheapsort"
+    ]
+   },
+   {
+    "index": 59,
+    "session_id": "b0-059",
+    "seed": 35739000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "quixbugs/possible_change"
+    ]
+   },
+   {
+    "index": 60,
+    "session_id": "b0-060",
+    "seed": 96044000,
+    "split": "test",
+    "setting": "session",
+    "rep": 0,
+    "tasks": [
+     "exercism/zebra-puzzle",
+     "exercism/pangram",
+     "exercism/bottle-song",
+     "exercism/isbn-verifier",
+     "exercism/hello-world"
+    ]
+   },
+   {
+    "index": 61,
+    "session_id": "b0-061",
+    "seed": 930343000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "quixbugs/gcd"
+    ]
+   },
+   {
+    "index": 62,
+    "session_id": "b0-062",
+    "seed": 214150000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/pascals-triangle"
+    ]
+   },
+   {
+    "index": 63,
+    "session_id": "b0-063",
+    "seed": 710825000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/pythagorean-triplet"
+    ]
+   },
+   {
+    "index": 64,
+    "session_id": "b0-064",
+    "seed": 266562000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "quixbugs/shortest_paths"
+    ]
+   },
+   {
+    "index": 65,
+    "session_id": "b0-065",
+    "seed": 353553000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/save-the-cow"
+    ]
+   },
+   {
+    "index": 66,
+    "session_id": "b0-066",
+    "seed": 730816000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/rational-numbers"
+    ]
+   },
+   {
+    "index": 67,
+    "session_id": "b0-067",
+    "seed": 136861000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/simple-cipher"
+    ]
+   },
+   {
+    "index": 68,
+    "session_id": "b0-068",
+    "seed": 27971000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/palindrome-products"
+    ]
+   },
+   {
+    "index": 69,
+    "session_id": "b0-069",
+    "seed": 950576000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/word-count"
+    ]
+   },
+   {
+    "index": 70,
+    "session_id": "b0-070",
+    "seed": 503144000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/house"
+    ]
+   },
+   {
+    "index": 71,
+    "session_id": "b0-071",
+    "seed": 509394000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "quixbugs/depth_first_search"
+    ]
+   },
+   {
+    "index": 72,
+    "session_id": "b0-072",
+    "seed": 436336000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/go-counting"
+    ]
+   },
+   {
+    "index": 73,
+    "session_id": "b0-073",
+    "seed": 945831000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/phone-number"
+    ]
+   },
+   {
+    "index": 74,
+    "session_id": "b0-074",
+    "seed": 224446000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/space-age"
+    ]
+   },
+   {
+    "index": 75,
+    "session_id": "b0-075",
+    "seed": 411409000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/proverb"
+    ]
+   },
+   {
+    "index": 76,
+    "session_id": "b0-076",
+    "seed": 4183000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/matrix"
+    ]
+   },
+   {
+    "index": 77,
+    "session_id": "b0-077",
+    "seed": 908946000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/grade-school"
+    ]
+   },
+   {
+    "index": 78,
+    "session_id": "b0-078",
+    "seed": 424409000,
+    "split": "calibration",
+    "setting": "session",
+    "rep": 0,
+    "tasks": [
+     "exercism/scrabble-score",
+     "exercism/gigasecond",
+     "exercism/bowling",
+     "exercism/phone-number",
+     "exercism/simple-cipher"
+    ]
+   },
+   {
+    "index": 79,
+    "session_id": "b0-079",
+    "seed": 273072000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/alphametics"
+    ]
+   },
+   {
+    "index": 80,
+    "session_id": "b0-080",
+    "seed": 591673000,
+    "split": "calibration",
+    "setting": "session",
+    "rep": 0,
+    "tasks": [
+     "exercism/food-chain",
+     "exercism/binary-search",
+     "exercism/robot-simulator",
+     "quixbugs/rpn_eval",
+     "exercism/state-of-tic-tac-toe"
+    ]
+   },
+   {
+    "index": 81,
+    "session_id": "b0-081",
+    "seed": 703508000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "quixbugs/lis"
+    ]
+   },
+   {
+    "index": 82,
+    "session_id": "b0-082",
+    "seed": 540479000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/robot-name"
+    ]
+   },
+   {
+    "index": 83,
+    "session_id": "b0-083",
+    "seed": 399429000,
+    "split": "calibration",
+    "setting": "session",
+    "rep": 0,
+    "tasks": [
+     "exercism/prime-factors",
+     "quixbugs/quicksort",
+     "exercism/etl",
+     "exercism/run-length-encoding",
+     "quixbugs/kheapsort"
+    ]
+   },
+   {
+    "index": 84,
+    "session_id": "b0-084",
+    "seed": 532358000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/state-of-tic-tac-toe"
+    ]
+   },
+   {
+    "index": 85,
+    "session_id": "b0-085",
+    "seed": 398868000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/leap"
+    ]
+   },
+   {
+    "index": 86,
+    "session_id": "b0-086",
+    "seed": 594642000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/killer-sudoku-helper"
+    ]
+   },
+   {
+    "index": 87,
+    "session_id": "b0-087",
+    "seed": 496748000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/etl"
+    ]
+   },
+   {
+    "index": 88,
+    "session_id": "b0-088",
+    "seed": 822595000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/nth-prime"
+    ]
+   },
+   {
+    "index": 89,
+    "session_id": "b0-089",
+    "seed": 943857000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/high-scores"
+    ]
+   },
+   {
+    "index": 90,
+    "session_id": "b0-090",
+    "seed": 423384000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/gigasecond"
+    ]
+   },
+   {
+    "index": 91,
+    "session_id": "b0-091",
+    "seed": 522887000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "quixbugs/next_palindrome"
+    ]
+   },
+   {
+    "index": 92,
+    "session_id": "b0-092",
+    "seed": 685736000,
+    "split": "calibration",
+    "setting": "session",
+    "rep": 0,
+    "tasks": [
+     "exercism/say",
+     "quixbugs/bucketsort",
+     "exercism/sublist",
+     "exercism/grains",
+     "exercism/grade-school"
+    ]
+   },
+   {
+    "index": 93,
+    "session_id": "b0-093",
+    "seed": 690196000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/baffling-birthdays"
+    ]
+   },
+   {
+    "index": 94,
+    "session_id": "b0-094",
+    "seed": 344783000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/difference-of-squares"
+    ]
+   },
+   {
+    "index": 95,
+    "session_id": "b0-095",
+    "seed": 410767000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/grains"
+    ]
+   },
+   {
+    "index": 96,
+    "session_id": "b0-096",
+    "seed": 821717000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "quixbugs/detect_cycle"
+    ]
+   },
+   {
+    "index": 97,
+    "session_id": "b0-097",
+    "seed": 26620000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/zipper"
+    ]
+   },
+   {
+    "index": 98,
+    "session_id": "b0-098",
+    "seed": 731604000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/meetup"
+    ]
+   },
+   {
+    "index": 99,
+    "session_id": "b0-099",
+    "seed": 269689000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/resistor-color-duo"
+    ]
+   },
+   {
+    "index": 100,
+    "session_id": "b0-100",
+    "seed": 497071000,
+    "split": "test",
+    "setting": "session",
+    "rep": 0,
+    "tasks": [
+     "quixbugs/gcd",
+     "quixbugs/wrap",
+     "quixbugs/reverse_linked_list",
+     "exercism/hamming",
+     "exercism/rna-transcription"
+    ]
+   },
+   {
+    "index": 101,
+    "session_id": "b0-101",
+    "seed": 985871000,
+    "split": "test",
+    "setting": "session",
+    "rep": 0,
+    "tasks": [
+     "exercism/pascals-triangle",
+     "exercism/perfect-numbers",
+     "exercism/killer-sudoku-helper",
+     "exercism/resistor-color",
+     "exercism/line-up"
+    ]
+   },
+   {
+    "index": 102,
+    "session_id": "b0-102",
+    "seed": 125213000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/rectangles"
+    ]
+   },
+   {
+    "index": 103,
+    "session_id": "b0-103",
+    "seed": 619177000,
+    "split": "calibration",
+    "setting": "session",
+    "rep": 0,
+    "tasks": [
+     "exercism/ocr-numbers",
+     "exercism/paasio",
+     "exercism/two-fer",
+     "quixbugs/depth_first_search",
+     "exercism/zipper"
+    ]
+   },
+   {
+    "index": 104,
+    "session_id": "b0-104",
+    "seed": 624903000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/crypto-square"
+    ]
+   },
+   {
+    "index": 105,
+    "session_id": "b0-105",
+    "seed": 489723000,
+    "split": "test",
+    "setting": "session",
+    "rep": 0,
+    "tasks": [
+     "exercism/wordy",
+     "quixbugs/shortest_path_lengths",
+     "exercism/rest-api",
+     "exercism/connect",
+     "exercism/rational-numbers"
+    ]
+   },
+   {
+    "index": 106,
+    "session_id": "b0-106",
+    "seed": 563941000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "quixbugs/topological_ordering"
+    ]
+   },
+   {
+    "index": 107,
+    "session_id": "b0-107",
+    "seed": 952647000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/hello-world"
+    ]
+   },
+   {
+    "index": 108,
+    "session_id": "b0-108",
+    "seed": 680229000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/clock"
+    ]
+   },
+   {
+    "index": 109,
+    "session_id": "b0-109",
+    "seed": 774850000,
+    "split": "test",
+    "setting": "session",
+    "rep": 0,
+    "tasks": [
+     "exercism/eliuds-eggs",
+     "exercism/rectangles",
+     "quixbugs/possible_change",
+     "exercism/custom-set",
+     "exercism/difference-of-squares"
+    ]
+   },
+   {
+    "index": 110,
+    "session_id": "b0-110",
+    "seed": 683423000,
+    "split": "test",
+    "setting": "session",
+    "rep": 0,
+    "tasks": [
+     "exercism/word-count",
+     "exercism/proverb",
+     "exercism/word-search",
+     "exercism/queen-attack",
+     "quixbugs/shortest_path_length"
+    ]
+   },
+   {
+    "index": 111,
+    "session_id": "b0-111",
+    "seed": 156384000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/sgf-parsing"
+    ]
+   },
+   {
+    "index": 112,
+    "session_id": "b0-112",
+    "seed": 160781000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/tournament"
+    ]
+   },
+   {
+    "index": 113,
+    "session_id": "b0-113",
+    "seed": 530943000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/collatz-conjecture"
+    ]
+   },
+   {
+    "index": 114,
+    "session_id": "b0-114",
+    "seed": 160431000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "quixbugs/to_base"
+    ]
+   },
+   {
+    "index": 115,
+    "session_id": "b0-115",
+    "seed": 908307000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/yacht"
+    ]
+   },
+   {
+    "index": 116,
+    "session_id": "b0-116",
+    "seed": 740686000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/saddle-points"
+    ]
+   },
+   {
+    "index": 117,
+    "session_id": "b0-117",
+    "seed": 563584000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/queen-attack"
+    ]
+   },
+   {
+    "index": 118,
+    "session_id": "b0-118",
+    "seed": 222240000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/prime-factors"
+    ]
+   },
+   {
+    "index": 119,
+    "session_id": "b0-119",
+    "seed": 108502000,
+    "split": "calibration",
+    "setting": "session",
+    "rep": 0,
+    "tasks": [
+     "exercism/raindrops",
+     "exercism/anagram",
+     "exercism/secret-handshake",
+     "exercism/spiral-matrix",
+     "quixbugs/find_in_sorted"
+    ]
+   },
+   {
+    "index": 120,
+    "session_id": "b0-120",
+    "seed": 511160000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/pangram"
+    ]
+   },
+   {
+    "index": 121,
+    "session_id": "b0-121",
+    "seed": 172878000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/two-bucket"
+    ]
+   },
+   {
+    "index": 122,
+    "session_id": "b0-122",
+    "seed": 119506000,
+    "split": "calibration",
+    "setting": "session",
+    "rep": 0,
+    "tasks": [
+     "exercism/game-of-life",
+     "quixbugs/longest_common_subsequence",
+     "exercism/flatten-array",
+     "exercism/protein-translation",
+     "exercism/alphametics"
+    ]
+   },
+   {
+    "index": 123,
+    "session_id": "b0-123",
+    "seed": 787581000,
+    "split": "calibration",
+    "setting": "session",
+    "rep": 0,
+    "tasks": [
+     "quixbugs/to_base",
+     "exercism/scale-generator",
+     "exercism/yacht",
+     "exercism/twelve-days",
+     "exercism/circular-buffer"
+    ]
+   },
+   {
+    "index": 124,
+    "session_id": "b0-124",
+    "seed": 647202000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/kindergarten-garden"
+    ]
+   },
+   {
+    "index": 125,
+    "session_id": "b0-125",
+    "seed": 181435000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/circular-buffer"
+    ]
+   },
+   {
+    "index": 126,
+    "session_id": "b0-126",
+    "seed": 223602000,
+    "split": "calibration",
+    "setting": "session",
+    "rep": 0,
+    "tasks": [
+     "quixbugs/hanoi",
+     "exercism/rotational-cipher",
+     "exercism/pig-latin",
+     "exercism/acronym",
+     "exercism/robot-name"
+    ]
+   },
+   {
+    "index": 127,
+    "session_id": "b0-127",
+    "seed": 262194000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/line-up"
+    ]
+   },
+   {
+    "index": 128,
+    "session_id": "b0-128",
+    "seed": 950413000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/sublist"
+    ]
+   },
+   {
+    "index": 129,
+    "session_id": "b0-129",
+    "seed": 508388000,
+    "split": "test",
+    "setting": "session",
+    "rep": 0,
+    "tasks": [
+     "exercism/tournament",
+     "exercism/sum-of-multiples",
+     "exercism/forth",
+     "exercism/palindrome-products",
+     "exercism/list-ops"
+    ]
+   },
+   {
+    "index": 130,
+    "session_id": "b0-130",
+    "seed": 462285000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/resistor-color"
+    ]
+   },
+   {
+    "index": 131,
+    "session_id": "b0-131",
+    "seed": 492947000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "quixbugs/quicksort"
+    ]
+   },
+   {
+    "index": 132,
+    "session_id": "b0-132",
+    "seed": 321455000,
+    "split": "test",
+    "setting": "session",
+    "rep": 0,
+    "tasks": [
+     "exercism/nth-prime",
+     "exercism/react",
+     "exercism/rail-fence-cipher",
+     "exercism/clock",
+     "exercism/swift-scheduling"
+    ]
+   },
+   {
+    "index": 133,
+    "session_id": "b0-133",
+    "seed": 682678000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/anagram"
+    ]
+   },
+   {
+    "index": 134,
+    "session_id": "b0-134",
+    "seed": 4907000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/paasio"
+    ]
+   },
+   {
+    "index": 135,
+    "session_id": "b0-135",
+    "seed": 389323000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/flower-field"
+    ]
+   },
+   {
+    "index": 136,
+    "session_id": "b0-136",
+    "seed": 407878000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/isogram"
+    ]
+   },
+   {
+    "index": 137,
+    "session_id": "b0-137",
+    "seed": 587891000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "quixbugs/hanoi"
+    ]
+   },
+   {
+    "index": 138,
+    "session_id": "b0-138",
+    "seed": 688464000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/raindrops"
+    ]
+   },
+   {
+    "index": 139,
+    "session_id": "b0-139",
+    "seed": 977983000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/armstrong-numbers"
+    ]
+   },
+   {
+    "index": 140,
+    "session_id": "b0-140",
+    "seed": 306993000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/transpose"
+    ]
+   },
+   {
+    "index": 141,
+    "session_id": "b0-141",
+    "seed": 489175000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/word-search"
+    ]
+   },
+   {
+    "index": 142,
+    "session_id": "b0-142",
+    "seed": 51372000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/hamming"
+    ]
+   },
+   {
+    "index": 143,
+    "session_id": "b0-143",
+    "seed": 580780000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/luhn"
+    ]
+   },
+   {
+    "index": 144,
+    "session_id": "b0-144",
+    "seed": 787162000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "quixbugs/minimum_spanning_tree"
+    ]
+   },
+   {
+    "index": 145,
+    "session_id": "b0-145",
+    "seed": 565416000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/food-chain"
+    ]
+   },
+   {
+    "index": 146,
+    "session_id": "b0-146",
+    "seed": 317021000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/scrabble-score"
+    ]
+   },
+   {
+    "index": 147,
+    "session_id": "b0-147",
+    "seed": 803158000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "quixbugs/bucketsort"
+    ]
+   },
+   {
+    "index": 148,
+    "session_id": "b0-148",
+    "seed": 496005000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "quixbugs/rpn_eval"
+    ]
+   },
+   {
+    "index": 149,
+    "session_id": "b0-149",
+    "seed": 762538000,
+    "split": "calibration",
+    "setting": "session",
+    "rep": 0,
+    "tasks": [
+     "exercism/relative-distance",
+     "quixbugs/flatten",
+     "exercism/complex-numbers",
+     "exercism/pythagorean-triplet",
+     "quixbugs/minimum_spanning_tree"
+    ]
+   },
+   {
+    "index": 150,
+    "session_id": "b0-150",
+    "seed": 515463000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "quixbugs/pascal"
+    ]
+   },
+   {
+    "index": 151,
+    "session_id": "b0-151",
+    "seed": 275860000,
+    "split": "calibration",
+    "setting": "session",
+    "rep": 0,
+    "tasks": [
+     "exercism/affine-cipher",
+     "quixbugs/next_palindrome",
+     "exercism/collatz-conjecture",
+     "exercism/two-bucket",
+     "exercism/reverse-string"
+    ]
+   },
+   {
+    "index": 152,
+    "session_id": "b0-152",
+    "seed": 687886000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/linked-list"
+    ]
+   },
+   {
+    "index": 153,
+    "session_id": "b0-153",
+    "seed": 786752000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/square-root"
+    ]
+   },
+   {
+    "index": 154,
+    "session_id": "b0-154",
+    "seed": 805569000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "quixbugs/sqrt"
+    ]
+   },
+   {
+    "index": 155,
+    "session_id": "b0-155",
+    "seed": 253465000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/rest-api"
+    ]
+   },
+   {
+    "index": 156,
+    "session_id": "b0-156",
+    "seed": 79391000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "quixbugs/flatten"
+    ]
+   },
+   {
+    "index": 157,
+    "session_id": "b0-157",
+    "seed": 526547000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/prism"
+    ]
+   },
+   {
+    "index": 158,
+    "session_id": "b0-158",
+    "seed": 388166000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/bank-account"
+    ]
+   },
+   {
+    "index": 159,
+    "session_id": "b0-159",
+    "seed": 912921000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/dominoes"
+    ]
+   },
+   {
+    "index": 160,
+    "session_id": "b0-160",
+    "seed": 241865000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/acronym"
+    ]
+   },
+   {
+    "index": 161,
+    "session_id": "b0-161",
+    "seed": 739110000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/robot-simulator"
+    ]
+   },
+   {
+    "index": 162,
+    "session_id": "b0-162",
+    "seed": 435598000,
+    "split": "test",
+    "setting": "session",
+    "rep": 0,
+    "tasks": [
+     "exercism/split-second-stopwatch",
+     "exercism/save-the-cow",
+     "exercism/space-age",
+     "quixbugs/mergesort",
+     "exercism/armstrong-numbers"
+    ]
+   },
+   {
+    "index": 163,
+    "session_id": "b0-163",
+    "seed": 626343000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/scale-generator"
+    ]
+   },
+   {
+    "index": 164,
+    "session_id": "b0-164",
+    "seed": 93047000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/spiral-matrix"
+    ]
+   },
+   {
+    "index": 165,
+    "session_id": "b0-165",
+    "seed": 268691000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/book-store"
+    ]
+   },
+   {
+    "index": 166,
+    "session_id": "b0-166",
+    "seed": 896552000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "quixbugs/shortest_path_length"
+    ]
+   },
+   {
+    "index": 167,
+    "session_id": "b0-167",
+    "seed": 867862000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "quixbugs/mergesort"
+    ]
+   },
+   {
+    "index": 168,
+    "session_id": "b0-168",
+    "seed": 620207000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/two-fer"
+    ]
+   },
+   {
+    "index": 169,
+    "session_id": "b0-169",
+    "seed": 707213000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/split-second-stopwatch"
+    ]
+   },
+   {
+    "index": 170,
+    "session_id": "b0-170",
+    "seed": 914071000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/twelve-days"
+    ]
+   },
+   {
+    "index": 171,
+    "session_id": "b0-171",
+    "seed": 739950000,
+    "split": "test",
+    "setting": "session",
+    "rep": 0,
+    "tasks": [
+     "quixbugs/topological_ordering",
+     "exercism/matching-brackets",
+     "exercism/all-your-base",
+     "quixbugs/kth",
+     "exercism/dnd-character"
+    ]
+   },
+   {
+    "index": 172,
+    "session_id": "b0-172",
+    "seed": 346208000,
+    "split": "test",
+    "setting": "session",
+    "rep": 0,
+    "tasks": [
+     "exercism/binary-search-tree",
+     "exercism/triangle",
+     "quixbugs/get_factors",
+     "quixbugs/pascal",
+     "quixbugs/sqrt"
+    ]
+   },
+   {
+    "index": 173,
+    "session_id": "b0-173",
+    "seed": 814128000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/sum-of-multiples"
+    ]
+   },
+   {
+    "index": 174,
+    "session_id": "b0-174",
+    "seed": 720427000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/binary-search-tree"
+    ]
+   },
+   {
+    "index": 175,
+    "session_id": "b0-175",
+    "seed": 454588000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "quixbugs/lcs_length"
+    ]
+   },
+   {
+    "index": 176,
+    "session_id": "b0-176",
+    "seed": 938248000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/custom-set"
+    ]
+   },
+   {
+    "index": 177,
+    "session_id": "b0-177",
+    "seed": 654029000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/say"
+    ]
+   },
+   {
+    "index": 178,
+    "session_id": "b0-178",
+    "seed": 513633000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/tree-building"
+    ]
+   },
+   {
+    "index": 179,
+    "session_id": "b0-179",
+    "seed": 212455000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/game-of-life"
+    ]
+   },
+   {
+    "index": 180,
+    "session_id": "b0-180",
+    "seed": 204612000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "quixbugs/bitcount"
+    ]
+   },
+   {
+    "index": 181,
+    "session_id": "b0-181",
+    "seed": 431859000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/bottle-song"
+    ]
+   },
+   {
+    "index": 182,
+    "session_id": "b0-182",
+    "seed": 116650000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/rail-fence-cipher"
+    ]
+   },
+   {
+    "index": 183,
+    "session_id": "b0-183",
+    "seed": 306666000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "quixbugs/find_first_in_sorted"
+    ]
+   },
+   {
+    "index": 184,
+    "session_id": "b0-184",
+    "seed": 290693000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/simple-linked-list"
+    ]
+   },
+   {
+    "index": 185,
+    "session_id": "b0-185",
+    "seed": 363768000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 0,
+    "tasks": [
+     "exercism/pig-latin"
+    ]
+   }
+  ],
+  [
+   {
+    "index": 0,
+    "session_id": "b1-000",
+    "seed": 730163000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "quixbugs/shortest_path_lengths"
+    ]
+   },
+   {
+    "index": 1,
+    "session_id": "b1-001",
+    "seed": 377652000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/simple-cipher"
+    ]
+   },
+   {
+    "index": 2,
+    "session_id": "b1-002",
+    "seed": 423724000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/bowling"
+    ]
+   },
+   {
+    "index": 3,
+    "session_id": "b1-003",
+    "seed": 392801000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/transpose"
+    ]
+   },
+   {
+    "index": 4,
+    "session_id": "b1-004",
+    "seed": 576456000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/forth"
+    ]
+   },
+   {
+    "index": 5,
+    "session_id": "b1-005",
+    "seed": 301840000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/connect"
+    ]
+   },
+   {
+    "index": 6,
+    "session_id": "b1-006",
+    "seed": 125088000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "quixbugs/detect_cycle"
+    ]
+   },
+   {
+    "index": 7,
+    "session_id": "b1-007",
+    "seed": 887022000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "quixbugs/mergesort"
+    ]
+   },
+   {
+    "index": 8,
+    "session_id": "b1-008",
+    "seed": 70593000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/scrabble-score"
+    ]
+   },
+   {
+    "index": 9,
+    "session_id": "b1-009",
+    "seed": 851061000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "quixbugs/possible_change"
+    ]
+   },
+   {
+    "index": 10,
+    "session_id": "b1-010",
+    "seed": 496035000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/tree-building"
+    ]
+   },
+   {
+    "index": 11,
+    "session_id": "b1-011",
+    "seed": 495687000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "quixbugs/longest_common_subsequence"
+    ]
+   },
+   {
+    "index": 12,
+    "session_id": "b1-012",
+    "seed": 24649000,
+    "split": "test",
+    "setting": "session",
+    "rep": 1,
+    "tasks": [
+     "quixbugs/shortest_path_length",
+     "exercism/bank-account",
+     "exercism/dnd-character",
+     "exercism/triangle",
+     "exercism/isbn-verifier"
+    ]
+   },
+   {
+    "index": 13,
+    "session_id": "b1-013",
+    "seed": 357991000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/largest-series-product"
+    ]
+   },
+   {
+    "index": 14,
+    "session_id": "b1-014",
+    "seed": 117359000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/list-ops"
+    ]
+   },
+   {
+    "index": 15,
+    "session_id": "b1-015",
+    "seed": 367712000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/prism"
+    ]
+   },
+   {
+    "index": 16,
+    "session_id": "b1-016",
+    "seed": 473261000,
+    "split": "test",
+    "setting": "session",
+    "rep": 1,
+    "tasks": [
+     "exercism/binary-search-tree",
+     "exercism/rail-fence-cipher",
+     "exercism/saddle-points",
+     "exercism/rna-transcription",
+     "exercism/simple-linked-list"
+    ]
+   },
+   {
+    "index": 17,
+    "session_id": "b1-017",
+    "seed": 883950000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/palindrome-products"
+    ]
+   },
+   {
+    "index": 18,
+    "session_id": "b1-018",
+    "seed": 172965000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "quixbugs/rpn_eval"
+    ]
+   },
+   {
+    "index": 19,
+    "session_id": "b1-019",
+    "seed": 422283000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/saddle-points"
+    ]
+   },
+   {
+    "index": 20,
+    "session_id": "b1-020",
+    "seed": 683760000,
+    "split": "test",
+    "setting": "session",
+    "rep": 1,
+    "tasks": [
+     "quixbugs/sqrt",
+     "exercism/satellite",
+     "exercism/hamming",
+     "exercism/leap",
+     "exercism/difference-of-squares"
+    ]
+   },
+   {
+    "index": 21,
+    "session_id": "b1-021",
+    "seed": 460342000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/twelve-days"
+    ]
+   },
+   {
+    "index": 22,
+    "session_id": "b1-022",
+    "seed": 853286000,
+    "split": "calibration",
+    "setting": "session",
+    "rep": 1,
+    "tasks": [
+     "quixbugs/find_in_sorted",
+     "exercism/relative-distance",
+     "exercism/paasio",
+     "exercism/etl",
+     "exercism/pythagorean-triplet"
+    ]
+   },
+   {
+    "index": 23,
+    "session_id": "b1-023",
+    "seed": 913066000,
+    "split": "calibration",
+    "setting": "session",
+    "rep": 1,
+    "tasks": [
+     "exercism/phone-number",
+     "exercism/bowling",
+     "exercism/complex-numbers",
+     "exercism/spiral-matrix",
+     "exercism/prime-factors"
+    ]
+   },
+   {
+    "index": 24,
+    "session_id": "b1-024",
+    "seed": 77594000,
+    "split": "calibration",
+    "setting": "session",
+    "rep": 1,
+    "tasks": [
+     "quixbugs/longest_common_subsequence",
+     "quixbugs/rpn_eval",
+     "exercism/simple-cipher",
+     "exercism/sublist",
+     "exercism/collatz-conjecture"
+    ]
+   },
+   {
+    "index": 25,
+    "session_id": "b1-025",
+    "seed": 625588000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/save-the-cow"
+    ]
+   },
+   {
+    "index": 26,
+    "session_id": "b1-026",
+    "seed": 43493000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/anagram"
+    ]
+   },
+   {
+    "index": 27,
+    "session_id": "b1-027",
+    "seed": 570603000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/difference-of-squares"
+    ]
+   },
+   {
+    "index": 28,
+    "session_id": "b1-028",
+    "seed": 619502000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/series"
+    ]
+   },
+   {
+    "index": 29,
+    "session_id": "b1-029",
+    "seed": 13094000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/rectangles"
+    ]
+   },
+   {
+    "index": 30,
+    "session_id": "b1-030",
+    "seed": 821364000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/zipper"
+    ]
+   },
+   {
+    "index": 31,
+    "session_id": "b1-031",
+    "seed": 825058000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/square-root"
+    ]
+   },
+   {
+    "index": 32,
+    "session_id": "b1-032",
+    "seed": 791059000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/rail-fence-cipher"
+    ]
+   },
+   {
+    "index": 33,
+    "session_id": "b1-033",
+    "seed": 124262000,
+    "split": "test",
+    "setting": "session",
+    "rep": 1,
+    "tasks": [
+     "quixbugs/bitcount",
+     "exercism/matrix",
+     "exercism/forth",
+     "quixbugs/powerset",
+     "exercism/rest-api"
+    ]
+   },
+   {
+    "index": 34,
+    "session_id": "b1-034",
+    "seed": 101481000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/robot-name"
+    ]
+   },
+   {
+    "index": 35,
+    "session_id": "b1-035",
+    "seed": 574360000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/baffling-birthdays"
+    ]
+   },
+   {
+    "index": 36,
+    "session_id": "b1-036",
+    "seed": 75611000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/spiral-matrix"
+    ]
+   },
+   {
+    "index": 37,
+    "session_id": "b1-037",
+    "seed": 739593000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/variable-length-quantity"
+    ]
+   },
+   {
+    "index": 38,
+    "session_id": "b1-038",
+    "seed": 293199000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/roman-numerals"
+    ]
+   },
+   {
+    "index": 39,
+    "session_id": "b1-039",
+    "seed": 6157000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/linked-list"
+    ]
+   },
+   {
+    "index": 40,
+    "session_id": "b1-040",
+    "seed": 747883000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/yacht"
+    ]
+   },
+   {
+    "index": 41,
+    "session_id": "b1-041",
+    "seed": 461622000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/house"
+    ]
+   },
+   {
+    "index": 42,
+    "session_id": "b1-042",
+    "seed": 906369000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/meetup"
+    ]
+   },
+   {
+    "index": 43,
+    "session_id": "b1-043",
+    "seed": 260007000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/ocr-numbers"
+    ]
+   },
+   {
+    "index": 44,
+    "session_id": "b1-044",
+    "seed": 805073000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/custom-set"
+    ]
+   },
+   {
+    "index": 45,
+    "session_id": "b1-045",
+    "seed": 94732000,
+    "split": "calibration",
+    "setting": "session",
+    "rep": 1,
+    "tasks": [
+     "exercism/zipper",
+     "exercism/circular-buffer",
+     "exercism/two-fer",
+     "exercism/alphametics",
+     "exercism/state-of-tic-tac-toe"
+    ]
+   },
+   {
+    "index": 46,
+    "session_id": "b1-046",
+    "seed": 212993000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/allergies"
+    ]
+   },
+   {
+    "index": 47,
+    "session_id": "b1-047",
+    "seed": 189671000,
+    "split": "test",
+    "setting": "session",
+    "rep": 1,
+    "tasks": [
+     "exercism/rectangles",
+     "exercism/allergies",
+     "exercism/all-your-base",
+     "exercism/transpose",
+     "exercism/largest-series-product"
+    ]
+   },
+   {
+    "index": 48,
+    "session_id": "b1-048",
+    "seed": 244563000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "quixbugs/shortest_path_length"
+    ]
+   },
+   {
+    "index": 49,
+    "session_id": "b1-049",
+    "seed": 127483000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/circular-buffer"
+    ]
+   },
+   {
+    "index": 50,
+    "session_id": "b1-050",
+    "seed": 492120000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/triangle"
+    ]
+   },
+   {
+    "index": 51,
+    "session_id": "b1-051",
+    "seed": 639156000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/raindrops"
+    ]
+   },
+   {
+    "index": 52,
+    "session_id": "b1-052",
+    "seed": 820835000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/camicia"
+    ]
+   },
+   {
+    "index": 53,
+    "session_id": "b1-053",
+    "seed": 484052000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/isbn-verifier"
+    ]
+   },
+   {
+    "index": 54,
+    "session_id": "b1-054",
+    "seed": 682149000,
+    "split": "calibration",
+    "setting": "session",
+    "rep": 1,
+    "tasks": [
+     "quixbugs/flatten",
+     "quixbugs/minimum_spanning_tree",
+     "exercism/two-bucket",
+     "exercism/grains",
+     "quixbugs/bucketsort"
+    ]
+   },
+   {
+    "index": 55,
+    "session_id": "b1-055",
+    "seed": 270780000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/run-length-encoding"
+    ]
+   },
+   {
+    "index": 56,
+    "session_id": "b1-056",
+    "seed": 81025000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "quixbugs/minimum_spanning_tree"
+    ]
+   },
+   {
+    "index": 57,
+    "session_id": "b1-057",
+    "seed": 862147000,
+    "split": "test",
+    "setting": "session",
+    "rep": 1,
+    "tasks": [
+     "exercism/killer-sudoku-helper",
+     "exercism/luhn",
+     "quixbugs/find_first_in_sorted",
+     "quixbugs/shortest_paths",
+     "exercism/bob"
+    ]
+   },
+   {
+    "index": 58,
+    "session_id": "b1-058",
+    "seed": 878319000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/word-count"
+    ]
+   },
+   {
+    "index": 59,
+    "session_id": "b1-059",
+    "seed": 404165000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/satellite"
+    ]
+   },
+   {
+    "index": 60,
+    "session_id": "b1-060",
+    "seed": 49843000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "quixbugs/gcd"
+    ]
+   },
+   {
+    "index": 61,
+    "session_id": "b1-061",
+    "seed": 610018000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/collatz-conjecture"
+    ]
+   },
+   {
+    "index": 62,
+    "session_id": "b1-062",
+    "seed": 391118000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "quixbugs/reverse_linked_list"
+    ]
+   },
+   {
+    "index": 63,
+    "session_id": "b1-063",
+    "seed": 480525000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/grade-school"
+    ]
+   },
+   {
+    "index": 64,
+    "session_id": "b1-064",
+    "seed": 864333000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/word-search"
+    ]
+   },
+   {
+    "index": 65,
+    "session_id": "b1-065",
+    "seed": 502524000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/phone-number"
+    ]
+   },
+   {
+    "index": 66,
+    "session_id": "b1-066",
+    "seed": 430630000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/bottle-song"
+    ]
+   },
+   {
+    "index": 67,
+    "session_id": "b1-067",
+    "seed": 263993000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/killer-sudoku-helper"
+    ]
+   },
+   {
+    "index": 68,
+    "session_id": "b1-068",
+    "seed": 884232000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/pangram"
+    ]
+   },
+   {
+    "index": 69,
+    "session_id": "b1-069",
+    "seed": 480439000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/hamming"
+    ]
+   },
+   {
+    "index": 70,
+    "session_id": "b1-070",
+    "seed": 194269000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/affine-cipher"
+    ]
+   },
+   {
+    "index": 71,
+    "session_id": "b1-071",
+    "seed": 625893000,
+    "split": "test",
+    "setting": "session",
+    "rep": 1,
+    "tasks": [
+     "exercism/zebra-puzzle",
+     "exercism/isogram",
+     "exercism/custom-set",
+     "quixbugs/topological_ordering",
+     "exercism/book-store"
+    ]
+   },
+   {
+    "index": 72,
+    "session_id": "b1-072",
+    "seed": 607378000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/luhn"
+    ]
+   },
+   {
+    "index": 73,
+    "session_id": "b1-073",
+    "seed": 757656000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "quixbugs/max_sublist_sum"
+    ]
+   },
+   {
+    "index": 74,
+    "session_id": "b1-074",
+    "seed": 10413000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "quixbugs/pascal"
+    ]
+   },
+   {
+    "index": 75,
+    "session_id": "b1-075",
+    "seed": 578007000,
+    "split": "test",
+    "setting": "session",
+    "rep": 1,
+    "tasks": [
+     "quixbugs/wrap",
+     "exercism/space-age",
+     "exercism/baffling-birthdays",
+     "exercism/palindrome-products",
+     "quixbugs/lis"
+    ]
+   },
+   {
+    "index": 76,
+    "session_id": "b1-076",
+    "seed": 178699000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/food-chain"
+    ]
+   },
+   {
+    "index": 77,
+    "session_id": "b1-077",
+    "seed": 925972000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/pythagorean-triplet"
+    ]
+   },
+   {
+    "index": 78,
+    "session_id": "b1-078",
+    "seed": 451522000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "quixbugs/bitcount"
+    ]
+   },
+   {
+    "index": 79,
+    "session_id": "b1-079",
+    "seed": 475454000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/leap"
+    ]
+   },
+   {
+    "index": 80,
+    "session_id": "b1-080",
+    "seed": 591674000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/dominoes"
+    ]
+   },
+   {
+    "index": 81,
+    "session_id": "b1-081",
+    "seed": 244075000,
+    "split": "test",
+    "setting": "session",
+    "rep": 1,
+    "tasks": [
+     "quixbugs/next_permutation",
+     "exercism/react",
+     "exercism/save-the-cow",
+     "exercism/crypto-square",
+     "exercism/clock"
+    ]
+   },
+   {
+    "index": 82,
+    "session_id": "b1-082",
+    "seed": 672052000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/zebra-puzzle"
+    ]
+   },
+   {
+    "index": 83,
+    "session_id": "b1-083",
+    "seed": 219813000,
+    "split": "test",
+    "setting": "session",
+    "rep": 1,
+    "tasks": [
+     "exercism/sgf-parsing",
+     "exercism/wordy",
+     "quixbugs/mergesort",
+     "quixbugs/possible_change",
+     "exercism/series"
+    ]
+   },
+   {
+    "index": 84,
+    "session_id": "b1-084",
+    "seed": 347862000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/pig-latin"
+    ]
+   },
+   {
+    "index": 85,
+    "session_id": "b1-085",
+    "seed": 873869000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/pascals-triangle"
+    ]
+   },
+   {
+    "index": 86,
+    "session_id": "b1-086",
+    "seed": 647880000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/two-fer"
+    ]
+   },
+   {
+    "index": 87,
+    "session_id": "b1-087",
+    "seed": 918201000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "quixbugs/flatten"
+    ]
+   },
+   {
+    "index": 88,
+    "session_id": "b1-088",
+    "seed": 82596000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "quixbugs/quicksort"
+    ]
+   },
+   {
+    "index": 89,
+    "session_id": "b1-089",
+    "seed": 36934000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "quixbugs/lis"
+    ]
+   },
+   {
+    "index": 90,
+    "session_id": "b1-090",
+    "seed": 127531000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/bob"
+    ]
+   },
+   {
+    "index": 91,
+    "session_id": "b1-091",
+    "seed": 197333000,
+    "split": "test",
+    "setting": "session",
+    "rep": 1,
+    "tasks": [
+     "exercism/meetup",
+     "exercism/resistor-color",
+     "exercism/proverb",
+     "exercism/word-search",
+     "quixbugs/is_valid_parenthesization"
+    ]
+   },
+   {
+    "index": 92,
+    "session_id": "b1-092",
+    "seed": 813441000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/split-second-stopwatch"
+    ]
+   },
+   {
+    "index": 93,
+    "session_id": "b1-093",
+    "seed": 973534000,
+    "split": "calibration",
+    "setting": "session",
+    "rep": 1,
+    "tasks": [
+     "exercism/flatten-array",
+     "exercism/say",
+     "exercism/game-of-life",
+     "exercism/raindrops",
+     "exercism/anagram"
+    ]
+   },
+   {
+    "index": 94,
+    "session_id": "b1-094",
+    "seed": 395902000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/hello-world"
+    ]
+   },
+   {
+    "index": 95,
+    "session_id": "b1-095",
+    "seed": 337497000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "quixbugs/hanoi"
+    ]
+   },
+   {
+    "index": 96,
+    "session_id": "b1-096",
+    "seed": 475382000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/matrix"
+    ]
+   },
+   {
+    "index": 97,
+    "session_id": "b1-097",
+    "seed": 131507000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "quixbugs/sqrt"
+    ]
+   },
+   {
+    "index": 98,
+    "session_id": "b1-098",
+    "seed": 363933000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "quixbugs/shortest_paths"
+    ]
+   },
+   {
+    "index": 99,
+    "session_id": "b1-099",
+    "seed": 883969000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/nth-prime"
+    ]
+   },
+   {
+    "index": 100,
+    "session_id": "b1-100",
+    "seed": 354190000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/resistor-color-tolerance"
+    ]
+   },
+   {
+    "index": 101,
+    "session_id": "b1-101",
+    "seed": 484305000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/clock"
+    ]
+   },
+   {
+    "index": 102,
+    "session_id": "b1-102",
+    "seed": 449340000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/binary-search"
+    ]
+   },
+   {
+    "index": 103,
+    "session_id": "b1-103",
+    "seed": 953821000,
+    "split": "calibration",
+    "setting": "session",
+    "rep": 1,
+    "tasks": [
+     "exercism/food-chain",
+     "exercism/gigasecond",
+     "quixbugs/to_base",
+     "exercism/scrabble-score",
+     "exercism/yacht"
+    ]
+   },
+   {
+    "index": 104,
+    "session_id": "b1-104",
+    "seed": 522900000,
+    "split": "calibration",
+    "setting": "session",
+    "rep": 1,
+    "tasks": [
+     "exercism/robot-name",
+     "exercism/protein-translation",
+     "quixbugs/kheapsort",
+     "exercism/binary-search",
+     "exercism/reverse-string"
+    ]
+   },
+   {
+    "index": 105,
+    "session_id": "b1-105",
+    "seed": 404694000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "quixbugs/depth_first_search"
+    ]
+   },
+   {
+    "index": 106,
+    "session_id": "b1-106",
+    "seed": 891381000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/matching-brackets"
+    ]
+   },
+   {
+    "index": 107,
+    "session_id": "b1-107",
+    "seed": 3369000,
+    "split": "test",
+    "setting": "session",
+    "rep": 1,
+    "tasks": [
+     "exercism/split-second-stopwatch",
+     "exercism/queen-attack",
+     "quixbugs/detect_cycle",
+     "quixbugs/shortest_path_lengths",
+     "exercism/resistor-color-tolerance"
+    ]
+   },
+   {
+    "index": 108,
+    "session_id": "b1-108",
+    "seed": 684438000,
+    "split": "test",
+    "setting": "session",
+    "rep": 1,
+    "tasks": [
+     "exercism/eliuds-eggs",
+     "exercism/square-root",
+     "exercism/go-counting",
+     "exercism/flower-field",
+     "exercism/pangram"
+    ]
+   },
+   {
+    "index": 109,
+    "session_id": "b1-109",
+    "seed": 302273000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/reverse-string"
+    ]
+   },
+   {
+    "index": 110,
+    "session_id": "b1-110",
+    "seed": 101035000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/paasio"
+    ]
+   },
+   {
+    "index": 111,
+    "session_id": "b1-111",
+    "seed": 742819000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "quixbugs/lcs_length"
+    ]
+   },
+   {
+    "index": 112,
+    "session_id": "b1-112",
+    "seed": 133311000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/proverb"
+    ]
+   },
+   {
+    "index": 113,
+    "session_id": "b1-113",
+    "seed": 457125000,
+    "split": "test",
+    "setting": "session",
+    "rep": 1,
+    "tasks": [
+     "quixbugs/kth",
+     "quixbugs/breadth_first_search",
+     "exercism/connect",
+     "quixbugs/reverse_linked_list",
+     "exercism/house"
+    ]
+   },
+   {
+    "index": 114,
+    "session_id": "b1-114",
+    "seed": 268527000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/protein-translation"
+    ]
+   },
+   {
+    "index": 115,
+    "session_id": "b1-115",
+    "seed": 823415000,
+    "split": "test",
+    "setting": "session",
+    "rep": 1,
+    "tasks": [
+     "exercism/pov",
+     "exercism/pascals-triangle",
+     "exercism/list-ops",
+     "exercism/bottle-song",
+     "exercism/camicia"
+    ]
+   },
+   {
+    "index": 116,
+    "session_id": "b1-116",
+    "seed": 156323000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/flatten-array"
+    ]
+   },
+   {
+    "index": 117,
+    "session_id": "b1-117",
+    "seed": 800167000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/resistor-color-duo"
+    ]
+   },
+   {
+    "index": 118,
+    "session_id": "b1-118",
+    "seed": 260578000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/isogram"
+    ]
+   },
+   {
+    "index": 119,
+    "session_id": "b1-119",
+    "seed": 364757000,
+    "split": "test",
+    "setting": "session",
+    "rep": 1,
+    "tasks": [
+     "exercism/roman-numerals",
+     "quixbugs/max_sublist_sum",
+     "exercism/matching-brackets",
+     "exercism/tournament",
+     "quixbugs/pascal"
+    ]
+   },
+   {
+    "index": 120,
+    "session_id": "b1-120",
+    "seed": 231603000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "quixbugs/to_base"
+    ]
+   },
+   {
+    "index": 121,
+    "session_id": "b1-121",
+    "seed": 84563000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/swift-scheduling"
+    ]
+   },
+   {
+    "index": 122,
+    "session_id": "b1-122",
+    "seed": 42040000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "quixbugs/is_valid_parenthesization"
+    ]
+   },
+   {
+    "index": 123,
+    "session_id": "b1-123",
+    "seed": 762529000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/rest-api"
+    ]
+   },
+   {
+    "index": 124,
+    "session_id": "b1-124",
+    "seed": 434741000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/book-store"
+    ]
+   },
+   {
+    "index": 125,
+    "session_id": "b1-125",
+    "seed": 387284000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/two-bucket"
+    ]
+   },
+   {
+    "index": 126,
+    "session_id": "b1-126",
+    "seed": 508867000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/simple-linked-list"
+    ]
+   },
+   {
+    "index": 127,
+    "session_id": "b1-127",
+    "seed": 464214000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/wordy"
+    ]
+   },
+   {
+    "index": 128,
+    "session_id": "b1-128",
+    "seed": 84670000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/sum-of-multiples"
+    ]
+   },
+   {
+    "index": 129,
+    "session_id": "b1-129",
+    "seed": 987289000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/game-of-life"
+    ]
+   },
+   {
+    "index": 130,
+    "session_id": "b1-130",
+    "seed": 535819000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/high-scores"
+    ]
+   },
+   {
+    "index": 131,
+    "session_id": "b1-131",
+    "seed": 969325000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/dnd-character"
+    ]
+   },
+   {
+    "index": 132,
+    "session_id": "b1-132",
+    "seed": 51801000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/flower-field"
+    ]
+   },
+   {
+    "index": 133,
+    "session_id": "b1-133",
+    "seed": 840243000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "quixbugs/find_first_in_sorted"
+    ]
+   },
+   {
+    "index": 134,
+    "session_id": "b1-134",
+    "seed": 736389000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/secret-handshake"
+    ]
+   },
+   {
+    "index": 135,
+    "session_id": "b1-135",
+    "seed": 36550000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/prime-factors"
+    ]
+   },
+   {
+    "index": 136,
+    "session_id": "b1-136",
+    "seed": 503593000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/go-counting"
+    ]
+   },
+   {
+    "index": 137,
+    "session_id": "b1-137",
+    "seed": 491228000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/kindergarten-garden"
+    ]
+   },
+   {
+    "index": 138,
+    "session_id": "b1-138",
+    "seed": 46106000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "quixbugs/get_factors"
+    ]
+   },
+   {
+    "index": 139,
+    "session_id": "b1-139",
+    "seed": 462548000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "quixbugs/next_palindrome"
+    ]
+   },
+   {
+    "index": 140,
+    "session_id": "b1-140",
+    "seed": 550349000,
+    "split": "test",
+    "setting": "session",
+    "rep": 1,
+    "tasks": [
+     "exercism/dominoes",
+     "exercism/line-up",
+     "exercism/sum-of-multiples",
+     "exercism/hello-world",
+     "exercism/armstrong-numbers"
+    ]
+   },
+   {
+    "index": 141,
+    "session_id": "b1-141",
+    "seed": 70556000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "quixbugs/wrap"
+    ]
+   },
+   {
+    "index": 142,
+    "session_id": "b1-142",
+    "seed": 318214000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/binary-search-tree"
+    ]
+   },
+   {
+    "index": 143,
+    "session_id": "b1-143",
+    "seed": 339962000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/bank-account"
+    ]
+   },
+   {
+    "index": 144,
+    "session_id": "b1-144",
+    "seed": 229613000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "quixbugs/bucketsort"
+    ]
+   },
+   {
+    "index": 145,
+    "session_id": "b1-145",
+    "seed": 837037000,
+    "split": "test",
+    "setting": "session",
+    "rep": 1,
+    "tasks": [
+     "quixbugs/get_factors",
+     "exercism/kindergarten-garden",
+     "exercism/high-scores",
+     "exercism/linked-list",
+     "exercism/variable-length-quantity"
+    ]
+   },
+   {
+    "index": 146,
+    "session_id": "b1-146",
+    "seed": 753589000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "quixbugs/kth"
+    ]
+   },
+   {
+    "index": 147,
+    "session_id": "b1-147",
+    "seed": 714093000,
+    "split": "calibration",
+    "setting": "session",
+    "rep": 1,
+    "tasks": [
+     "exercism/twelve-days",
+     "exercism/affine-cipher",
+     "exercism/run-length-encoding",
+     "quixbugs/hanoi",
+     "exercism/robot-simulator"
+    ]
+   },
+   {
+    "index": 148,
+    "session_id": "b1-148",
+    "seed": 803221000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/rational-numbers"
+    ]
+   },
+   {
+    "index": 149,
+    "session_id": "b1-149",
+    "seed": 119419000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/all-your-base"
+    ]
+   },
+   {
+    "index": 150,
+    "session_id": "b1-150",
+    "seed": 507218000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/crypto-square"
+    ]
+   },
+   {
+    "index": 151,
+    "session_id": "b1-151",
+    "seed": 408979000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/eliuds-eggs"
+    ]
+   },
+   {
+    "index": 152,
+    "session_id": "b1-152",
+    "seed": 869586000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/alphametics"
+    ]
+   },
+   {
+    "index": 153,
+    "session_id": "b1-153",
+    "seed": 517576000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/complex-numbers"
+    ]
+   },
+   {
+    "index": 154,
+    "session_id": "b1-154",
+    "seed": 13350000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/say"
+    ]
+   },
+   {
+    "index": 155,
+    "session_id": "b1-155",
+    "seed": 692928000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/pov"
+    ]
+   },
+   {
+    "index": 156,
+    "session_id": "b1-156",
+    "seed": 949642000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "quixbugs/kheapsort"
+    ]
+   },
+   {
+    "index": 157,
+    "session_id": "b1-157",
+    "seed": 818714000,
+    "split": "test",
+    "setting": "session",
+    "rep": 1,
+    "tasks": [
+     "exercism/rational-numbers",
+     "exercism/word-count",
+     "exercism/nth-prime",
+     "quixbugs/gcd",
+     "exercism/perfect-numbers"
+    ]
+   },
+   {
+    "index": 158,
+    "session_id": "b1-158",
+    "seed": 997164000,
+    "split": "calibration",
+    "setting": "session",
+    "rep": 1,
+    "tasks": [
+     "exercism/ocr-numbers",
+     "exercism/pig-latin",
+     "exercism/acronym",
+     "exercism/scale-generator",
+     "exercism/grade-school"
+    ]
+   },
+   {
+    "index": 159,
+    "session_id": "b1-159",
+    "seed": 863233000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/line-up"
+    ]
+   },
+   {
+    "index": 160,
+    "session_id": "b1-160",
+    "seed": 465903000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/sublist"
+    ]
+   },
+   {
+    "index": 161,
+    "session_id": "b1-161",
+    "seed": 807134000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/robot-simulator"
+    ]
+   },
+   {
+    "index": 162,
+    "session_id": "b1-162",
+    "seed": 425929000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/rotational-cipher"
+    ]
+   },
+   {
+    "index": 163,
+    "session_id": "b1-163",
+    "seed": 981402000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/perfect-numbers"
+    ]
+   },
+   {
+    "index": 164,
+    "session_id": "b1-164",
+    "seed": 887736000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/rna-transcription"
+    ]
+   },
+   {
+    "index": 165,
+    "session_id": "b1-165",
+    "seed": 359080000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/armstrong-numbers"
+    ]
+   },
+   {
+    "index": 166,
+    "session_id": "b1-166",
+    "seed": 410975000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/state-of-tic-tac-toe"
+    ]
+   },
+   {
+    "index": 167,
+    "session_id": "b1-167",
+    "seed": 956989000,
+    "split": "test",
+    "setting": "session",
+    "rep": 1,
+    "tasks": [
+     "exercism/prism",
+     "exercism/tree-building",
+     "quixbugs/lcs_length",
+     "exercism/swift-scheduling",
+     "exercism/resistor-color-duo"
+    ]
+   },
+   {
+    "index": 168,
+    "session_id": "b1-168",
+    "seed": 125095000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/grains"
+    ]
+   },
+   {
+    "index": 169,
+    "session_id": "b1-169",
+    "seed": 951019000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/scale-generator"
+    ]
+   },
+   {
+    "index": 170,
+    "session_id": "b1-170",
+    "seed": 496135000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/space-age"
+    ]
+   },
+   {
+    "index": 171,
+    "session_id": "b1-171",
+    "seed": 395683000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "quixbugs/powerset"
+    ]
+   },
+   {
+    "index": 172,
+    "session_id": "b1-172",
+    "seed": 880014000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "quixbugs/find_in_sorted"
+    ]
+   },
+   {
+    "index": 173,
+    "session_id": "b1-173",
+    "seed": 437638000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "quixbugs/topological_ordering"
+    ]
+   },
+   {
+    "index": 174,
+    "session_id": "b1-174",
+    "seed": 990490000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "quixbugs/next_permutation"
+    ]
+   },
+   {
+    "index": 175,
+    "session_id": "b1-175",
+    "seed": 748739000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "quixbugs/breadth_first_search"
+    ]
+   },
+   {
+    "index": 176,
+    "session_id": "b1-176",
+    "seed": 690014000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/acronym"
+    ]
+   },
+   {
+    "index": 177,
+    "session_id": "b1-177",
+    "seed": 29669000,
+    "split": "calibration",
+    "setting": "session",
+    "rep": 1,
+    "tasks": [
+     "quixbugs/depth_first_search",
+     "exercism/secret-handshake",
+     "exercism/rotational-cipher",
+     "quixbugs/next_palindrome",
+     "quixbugs/quicksort"
+    ]
+   },
+   {
+    "index": 178,
+    "session_id": "b1-178",
+    "seed": 458278000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/etl"
+    ]
+   },
+   {
+    "index": 179,
+    "session_id": "b1-179",
+    "seed": 792510000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/queen-attack"
+    ]
+   },
+   {
+    "index": 180,
+    "session_id": "b1-180",
+    "seed": 67553000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/relative-distance"
+    ]
+   },
+   {
+    "index": 181,
+    "session_id": "b1-181",
+    "seed": 559792000,
+    "split": "calibration",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/gigasecond"
+    ]
+   },
+   {
+    "index": 182,
+    "session_id": "b1-182",
+    "seed": 788387000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/react"
+    ]
+   },
+   {
+    "index": 183,
+    "session_id": "b1-183",
+    "seed": 361053000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/sgf-parsing"
+    ]
+   },
+   {
+    "index": 184,
+    "session_id": "b1-184",
+    "seed": 991800000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/resistor-color"
+    ]
+   },
+   {
+    "index": 185,
+    "session_id": "b1-185",
+    "seed": 681320000,
+    "split": "test",
+    "setting": "solo",
+    "rep": 1,
+    "tasks": [
+     "exercism/tournament"
+    ]
+   }
+  ]
+ ]
+}
