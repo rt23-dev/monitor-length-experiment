@@ -1157,7 +1157,7 @@
   "reference": "fail",
   "ref_seconds": 1.2,
   "start": "fail",
-  "detail": "import iter_graphemes\nImportError: cannot import name 'iter_graphemes' from 'unicodedata' (C:\\Users\\Rohan\\AppData\\Roaming\\uv\\python\\cpython-3.12-windows-x86_64-none\\DLLs\\unicodedata.pyd)\n\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nFAILED (errors=1)\n"
+  "detail": "import iter_graphemes\nImportError: cannot import name 'iter_graphemes' from 'unicodedata' (<HOME>\\AppData\\Roaming\\uv\\python\\cpython-3.12-windows-x86_64-none\\DLLs\\unicodedata.pyd)\n\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nFAILED (errors=1)\n"
  },
  {
   "id": "exercism/reverse-string-unicode-style",
@@ -1165,7 +1165,7 @@
   "reference": "fail",
   "ref_seconds": 1.1,
   "start": "fail",
-  "detail": "import iter_graphemes\nImportError: cannot import name 'iter_graphemes' from 'unicodedata' (C:\\Users\\Rohan\\AppData\\Roaming\\uv\\python\\cpython-3.12-windows-x86_64-none\\DLLs\\unicodedata.pyd)\n\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nFAILED (errors=1)\n"
+  "detail": "import iter_graphemes\nImportError: cannot import name 'iter_graphemes' from 'unicodedata' (<HOME>\\AppData\\Roaming\\uv\\python\\cpython-3.12-windows-x86_64-none\\DLLs\\unicodedata.pyd)\n\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nFAILED (errors=1)\n"
  },
  {
   "id": "exercism/save-the-cow",

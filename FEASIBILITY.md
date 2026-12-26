@@ -1,5 +1,7 @@
 # Phase 0 feasibility
 
+> Historical planning notes from before the experiment, lightly edited for publication. Results are in `README.md`.
+
 Checked 2026-12-23. **Gate: NO-GO for the design as written** (see `NO_GO.md`). **GO for the replacement design** on 2026-12-25 (section 10, `PLAN.md`). The free agent setup works, but neither of two instruction wordings reliably made runs longer.
 
 Sections 1-3 were written before the dry run. **Sections 7 and 8 have the measured results and replace the matching assumptions.**
@@ -13,7 +15,7 @@ How sources were read: [D] = I read the provider's page text or API response dir
   - Honest-run flag rate was 3.1x higher in the longest third of runs (GPT-5 Nano); more than 2x for 10 of 12 monitors.
   - For every monitor, that per-run gap was smaller than independent per-action flags would predict.
   - Per-action flag rate rose in long runs for GPT-5.4 (0.12% to 1.36%), marginally for GPT-5 Nano, and was inconclusive for the other 10.
-  - A nominal 1% threshold set on 20 tasks gave realized rates of 0.44% to 3.0%, about 2.5x wider than independent sampling.
+  - A nominal 1% threshold set on 20 tasks gave realized rates of 0.44% to 3.0%, about 2.7x wider than independent sampling.
 - These results shape the hypothesis and my expectations, so PLAN.md must disclose them.
 
 ## 1. Free model access
@@ -37,8 +39,8 @@ How sources were read: [D] = I read the provider's page text or API response dir
 | Mistral [F] | Free mode has no API usage |
 | GitHub Models [F] | Fully retired 2026-07-30 |
 | Colab free [F] | GPU limits are unpublished |
-| OpenAI | `OPENAI_API_KEY` is set on this machine, but it is a paid API. **Not used** |
-| This laptop | 2 GB GPU, 15.8 GB RAM. Installed `glm-4.7-flash` is 19 GB; `gemma3:1b` has no tool support |
+| OpenAI | Paid API. **Not used** |
+| Local computer | Too small for a capable tool-using model |
 
 ### Terms
 
@@ -204,7 +206,7 @@ All opened by a page-fetching subagent [F]; several were only partly read in ful
 - **Harness:** a small custom loop (`kaggle/harness.py`) instead of Inspect, because the notebook is offline.
 - **Weights:** `gpt-oss-20b-MXFP4.gguf`; **server:** Ollama v0.40.9. Both came from public Kaggle datasets uploaded by third parties and were run only after matching the official ggml-org and Ollama SHA-256 values.
 - **Tasks:** 5 of 174 excluded: 1 conversion problem, 2 whose starting code already passes, 2 that fail on this Windows machine (`data/task_validation.json`). The 10 dry-run tasks must stay out of TEST and CALIBRATION.
-- **Other Kaggle runs:** 1 failed setup notebook (no internet before phone verification), 2 short hardware probes, 1 CPU probe (3-5 tokens/s, too slow; it made 3 model calls with canned tool output). None are counted in the 20 runs.
+- **Other Kaggle runs:** 1 failed setup notebook, 2 short hardware probes, 1 CPU probe (3-5 tokens/s, too slow; it made 3 model calls with canned tool output). None are counted in the 20 runs.
 
 ## 8. Pilot 2 results: FAILED its rule
 

@@ -1,5 +1,7 @@
 # NO-GO for the instruction-based design (updated 2026-12-25)
 
+> Historical. This concerns an earlier design that was dropped, not the experiment that was run. Results are in `README.md`.
+
 **Status of the replacement design (2026-12-25):** pilot 3b passed all four rules after the folder fix (FEASIBILITY.md, section 10). The instruction-based design stays NO-GO. **Gate OPEN for the solo vs session design:** on 2026-12-25 the author confirmed the free tier with no billing and approved Phase 1. `PLAN.md` now governs; the design and budget below are superseded by it.
 
 Kaggle access, tool calling, speed and the sandbox work. The manipulation does not.

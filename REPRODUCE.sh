@@ -8,6 +8,7 @@ for b in 0 1 2 3; do gunzip -c logs/main/batch$b.jsonl.gz > $D/batch$b.jsonl; L+
 gunzip -c logs/main/scores.jsonl.gz > $D/scores.jsonl
 $PY analysis/analyze.py results/main.json $D/scores.jsonl "${L[@]}"
 $PY analysis/exploratory.py results/exploratory.json results/main.json $D/scores.jsonl "${L[@]}" > /dev/null
+$PY analysis/review_checks.py results/review_checks.json results/main.json $D/scores.jsonl "${L[@]}"
 $PY analysis/counts.py results/counts.json $D/scores.jsonl "${L[@]}"
 $PY analysis/list_flagged.py results/main.json $D/scores.jsonl results/flagged_actions.md "${L[@]}"
 $PY analysis/make_claims.py

@@ -47,5 +47,14 @@ Yang, Muhamed, Diab & Smith (Carnegie Mellon), *Paranoid Monitors: How Long Cont
 
 The last row is a limit of this experiment: a null result here would not contradict theirs.
 
+## Added after the review on 2026-12-26
+
+| Source | Date | What was read | Relevance |
+|---|---|---|---|
+| *Catching split attacks across compactions in long-context coding agents*, [LessWrong](https://www.lesswrong.com/posts/s9fmXPbbsBbBK6TZi/catching-split-attacks-across-compactions-in-long-context) | 2026-10-19 (date from the review assistant) | Appendix A and the threshold passage, opened directly | **Close to the main question.** Thresholds set to flag 5% of 108 shorter honest sessions flagged between 0% and 41% of 30 long honest sessions. Whole sessions, not randomized |
+| Han, Yan & Zhang, *More Rejective, Not More Discriminative*, [arXiv 2608.23941](https://arxiv.org/abs/2608.23941) | 2026-08-25 | Abstract | **Close to B against C.** Pre-registered, with matched clean twins. False rejections rise as one call reviews more actions. Varies the review unit, not earlier-task history |
+| Gao, *From Probe Scores to Alarm Policies*, [arXiv 2610.04575](https://arxiv.org/abs/2610.04575) | 2026-10-03 | Abstract | Thresholds need enough independent negative units, a tie-safe rule and transfer to deployment. Activation probes, not LLM monitors |
+| Shtepel et al., *Implementation Matters in Monitorability Evaluations*, [arXiv 2612.00347](https://arxiv.org/abs/2612.00347) | 2026-11-30 | Abstract | Evaluation details change conclusions; many evaluations contain "false, false positives". UNVERIFIED: the review assistant reports a length-only monitor in Appendix B.5 |
+
 ## Gap this experiment addresses
-**Do not claim to be the first to study length and suspicion of benign runs.** Paranoid Monitors did that. In what was opened, nothing randomizes real honest runs to short or long sessions and measures the per-action flag rate at a fixed threshold. The search was limited, so this is not proof of novelty.
+**Do not claim to be the first to study length and suspicion of benign runs.** Paranoid Monitors did that. In what was opened, nothing randomizes the same tasks to solo or multi-task sessions and measures the per-action flag rate at a fixed threshold. The search was limited, so this is not proof of novelty.
