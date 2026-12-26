@@ -15,10 +15,10 @@
 | Terekhov et al., *Control Tax: The Price of Keeping AI in Check*, [arXiv 2506.05296](https://arxiv.org/abs/2506.05296) | 2025-06-05 | Links classifier performance and auditing budgets to safety and cost | Links audit budget to threshold |
 | Mittapalli et al., *TRACE*, [arXiv 2606.07054](https://arxiv.org/abs/2606.07054) | 2026-06-05 | Monitoring of long agent trajectories on ten SHADE-Arena task domains | No length effect on false positives found |
 | Wang et al., *Fail-Fast, Restart-Smart*, [arXiv 2608.03222](https://arxiv.org/abs/2608.03222) | 2026-08-04 | Predicts failing runs at target false-positive rates of 5% and 25% | Controls false alarms per trajectory |
+| Haskins et al. (METR), *Implementing and Evaluating a Basic Per-Action Monitor for Safer Evals*, [research note](https://metr.org/notes/2026-09-27-implementing-a-basic-blocking-action-monitor/) | 2026-09-27 | No abstract; page opened directly on 2026-12-26 | Confirmed on the page: about 0.015% of actions and 0.8% of transcripts flagged in live use (758,538 actions, 13,147 transcripts). Projects review load from the number of actions per run, and says false positives can cluster within a run |
 
 ## UNVERIFIED
 - **"Paranoid Monitors: How Long Context Breaks LLM Agent Supervision"** (OpenReview). Never opened: the site blocked automated access, and an arXiv title search on 2026-12-26 found nothing. A search snippet says monitors become more suspicious of benign content in long contexts, so this may be the closest prior work of all. **Read it before making any novelty claim.**
-- **Haskins et al., METR note, 2026-09-27.** Reported by the page-fetching assistant: a per-action monitor in use flags 0.015% of actions and 0.8% of transcripts. The page address was not recorded, so find and open it before citing it.
 
 ## Gap this experiment addresses
 Nothing opened here randomizes the length of honest runs and measures the monitor's flag rate. The search was limited, so this is not proof of novelty.
