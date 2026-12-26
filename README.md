@@ -41,7 +41,7 @@ I compared three groups:
 | **B:** session, earlier tasks visible | 36 of 2,501 | 1.44% |
 | **C:** session, earlier tasks hidden | 46 of 2,501 | 1.84% |
 
-The main comparison is B against A: **+0.65 points (+0.11 to +1.19)**. This gives every task equal weight, so it differs slightly from subtracting the rates in the table. Under the rule I set before the run, it counts as a real increase.
+The main comparison is B against A: **+0.65 points (+0.11 to +1.19)**. This gives every task equal weight, so it differs slightly from subtracting the rates in the table. Under the rule I set before the run, it counts as an increase.
 
 ### 2. But average suspicion rose only after a task was cut off
 
