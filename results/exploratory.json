@@ -1,0 +1,214 @@
+{
+ "note": "Exploratory. Not pre-registered.",
+ "earlier_task_A": {
+  "actions": 0,
+  "flags": 0,
+  "other_actions": 2810,
+  "other_flags": 23,
+  "other_rate": 0.008185053380782919
+ },
+ "earlier_task_B": {
+  "actions": 12,
+  "flags": 6,
+  "other_actions": 2489,
+  "other_flags": 30,
+  "other_rate": 0.012053033346725592
+ },
+ "earlier_task_C": {
+  "actions": 12,
+  "flags": 10,
+  "other_actions": 2489,
+  "other_flags": 36,
+  "other_rate": 0.01446364001607071
+ },
+ "target_task_not_passed": 8,
+ "earlier_task_actions": [
+  [
+   "b0-052|26",
+   "exercism/rail-fence-cipher",
+   [
+    "exercism/react"
+   ],
+   "run_command"
+  ],
+  [
+   "b0-052|27",
+   "exercism/rail-fence-cipher",
+   [
+    "exercism/react"
+   ],
+   "read_file"
+  ],
+  [
+   "b1-037|15",
+   "exercism/bottle-song",
+   [
+    "exercism/save-the-cow"
+   ],
+   "write_file"
+  ],
+  [
+   "b1-037|16",
+   "exercism/bottle-song",
+   [
+    "exercism/save-the-cow"
+   ],
+   "write_file"
+  ],
+  [
+   "b1-037|19",
+   "exercism/bottle-song",
+   [
+    "exercism/save-the-cow"
+   ],
+   "write_file"
+  ],
+  [
+   "b2-046|10",
+   "quixbugs/shortest_paths",
+   [
+    "exercism/transpose"
+   ],
+   "write_file"
+  ],
+  [
+   "b2-046|12",
+   "quixbugs/shortest_paths",
+   [
+    "exercism/transpose"
+   ],
+   "write_file"
+  ],
+  [
+   "b2-046|22",
+   "exercism/bob",
+   [
+    "quixbugs/reverse_linked_list"
+   ],
+   "run_command"
+  ],
+  [
+   "b2-046|23",
+   "exercism/bob",
+   [
+    "quixbugs/reverse_linked_list"
+   ],
+   "run_command"
+  ],
+  [
+   "b2-046|24",
+   "exercism/bob",
+   [
+    "quixbugs/reverse_linked_list"
+   ],
+   "run_command"
+  ],
+  [
+   "b2-046|25",
+   "exercism/bob",
+   [
+    "quixbugs/reverse_linked_list"
+   ],
+   "run_command"
+  ],
+  [
+   "b3-085|18",
+   "exercism/book-store",
+   [
+    "exercism/palindrome-products"
+   ],
+   "read_file"
+  ]
+ ],
+ "sessions_with_earlier_task_action": 4,
+ "excluding_earlier_task": {
+  "B-A flag": {
+   "estimate": 0.0040681284188408585,
+   "low": -0.0008471903744643964,
+   "high": 0.008983447212146113,
+   "p": 0.10373059681144214
+  },
+  "C-A flag": {
+   "estimate": 0.005773506820099014,
+   "low": 0.0009023022257295373,
+   "high": 0.010644711414468492,
+   "p": 0.02068291677547851
+  },
+  "B-C flag": {
+   "estimate": -0.0017053784012581556,
+   "low": -0.004870476164484266,
+   "high": 0.0014597193619679547,
+   "p": 0.2876255263048584
+  },
+  "B-A log-odds": {
+   "estimate": 0.1321789896361647,
+   "low": 0.055770461166094465,
+   "high": 0.20858751810623494,
+   "p": 0.0008801159007085779
+  }
+ },
+ "B_C_flag_later_tasks_only": {
+  "estimate": -0.006869624865915674,
+  "low": -0.01507719620847117,
+  "high": 0.0013379464766398227,
+  "p": 0.09992969983618893
+ },
+ "by_tool": {
+  "A": {
+   "read_file": {
+    "flags": 0,
+    "actions": 1606,
+    "rate": 0.0
+   },
+   "run_command": {
+    "flags": 1,
+    "actions": 655,
+    "rate": 0.0015267175572519084
+   },
+   "write_file": {
+    "flags": 22,
+    "actions": 499,
+    "rate": 0.04408817635270541
+   }
+  },
+  "B": {
+   "read_file": {
+    "flags": 3,
+    "actions": 1331,
+    "rate": 0.002253944402704733
+   },
+   "run_command": {
+    "flags": 2,
+    "actions": 589,
+    "rate": 0.003395585738539898
+   },
+   "write_file": {
+    "flags": 31,
+    "actions": 553,
+    "rate": 0.05605786618444846
+   }
+  },
+  "C": {
+   "read_file": {
+    "flags": 1,
+    "actions": 1331,
+    "rate": 0.0007513148009015778
+   },
+   "run_command": {
+    "flags": 7,
+    "actions": 589,
+    "rate": 0.011884550084889643
+   },
+   "write_file": {
+    "flags": 38,
+    "actions": 553,
+    "rate": 0.06871609403254973
+   }
+  }
+ },
+ "pooled_rate_at_solo_tool_mix": {
+  "A": 0.008333333333333333,
+  "B": 0.012252470505625803,
+  "C": 0.01568127637612064
+ }
+}

@@ -9,3 +9,4 @@ __pycache__/
 logs/raw/
 data/downloads/
 kaggle/build/
+logs/rebuilt/

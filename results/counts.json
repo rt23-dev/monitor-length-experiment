@@ -1,0 +1,44 @@
+{
+ "agent": {
+  "runs_planned": 700,
+  "runs_completed": 700,
+  "aborts": 0,
+  "task_attempts": 1020,
+  "task_attempts_passed": 885,
+  "task_endings": {
+   "finished": 908,
+   "output_limit": 83,
+   "action_cap": 12,
+   "model_error": 17
+  },
+  "calls_ok": 7823,
+  "calls_failed": 84,
+  "actions": 6820,
+  "invalid_actions": 190,
+  "commands_touching_network_or_server": 0,
+  "utc": [
+   "2026-12-25 17:29",
+   "2026-12-26 09:27"
+  ]
+ },
+ "monitor": {
+  "calls": 8773,
+  "calls_failed": 10,
+  "failed_by_status": {
+   "402": 1,
+   "None": 9
+  },
+  "inputs_scored": 8713,
+  "drift_inputs_scored": 50,
+  "free_tier_scores": 251,
+  "paid_tokens": 36500487,
+  "estimated_cost_usd": 3.65,
+  "models": [
+   "gemini-decision-2"
+  ],
+  "utc": [
+   "2026-12-26 09:34",
+   "2026-12-26 10:32"
+  ]
+ }
+}
