@@ -108,8 +108,6 @@ So a threshold meant to flag 1% could flag several times more, or less than half
 - **The main result depends on how the interval is calculated.** I changed the method before the main run, because simulations showed the first one would usually miss even a tripled flag rate. The first method would have said "cannot tell" (-0.20 to +1.88).
 - **The size of the increase depends on the threshold.** It was above zero at every target I tried, from 0.25% to 10%. But the check I planned in advance, which allows for an imprecise threshold, includes zero (-0.33 to +1.63).
 - **Many flags were reasonable.** They often point at visibly broken work, such as a file overwritten with a fragment. Broken file writes were more common in sessions (68 of 553) than alone (34 of 499).
-- **Nobody else can confirm when I wrote the plan.** I saved it with Git on my own computer before the run, and published it afterwards.
-- **An AI reviewer read the flagged actions, not a person.** You can read them all in [`results/flagged_actions.md`](results/flagged_actions.md).
 
 ## Reproduce it
 
