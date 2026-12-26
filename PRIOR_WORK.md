@@ -17,8 +17,35 @@
 | Wang et al., *Fail-Fast, Restart-Smart*, [arXiv 2608.03222](https://arxiv.org/abs/2608.03222) | 2026-08-04 | Predicts failing runs at target false-positive rates of 5% and 25% | Controls false alarms per trajectory |
 | Haskins et al. (METR), *Implementing and Evaluating a Basic Per-Action Monitor for Safer Evals*, [research note](https://metr.org/notes/2026-09-27-implementing-a-basic-blocking-action-monitor/) | 2026-09-27 | No abstract; page opened directly on 2026-12-26 | Confirmed on the page: about 0.015% of actions and 0.8% of transcripts flagged in live use (758,538 actions, 13,147 transcripts). Projects review load from the number of actions per run, and says false positives can cluster within a run |
 
-## UNVERIFIED
-- **"Paranoid Monitors: How Long Context Breaks LLM Agent Supervision"** (OpenReview). Never opened: the site blocked automated access, and an arXiv title search on 2026-12-26 found nothing. A search snippet says monitors become more suspicious of benign content in long contexts, so this may be the closest prior work of all. **Read it before making any novelty claim.**
+## Closest prior work: Paranoid Monitors
+Yang, Muhamed, Diab & Smith (Carnegie Mellon), *Paranoid Monitors: How Long Context Breaks LLM Agent Supervision*, CAO Workshop at ICLR 2026 (OpenReview). The full PDF, supplied by the author of this repo, was read on 2026-12-26.
+
+**What they did:** took ShadeArena bank-transfer transcripts, lengthened them to 50k+ tokens by inserting email and file searches, and had seven Claude models score each whole transcript from 1 to 5. Each malicious transcript has a benign twin.
+
+**What they claim:** standard monitors become "paranoid" past about 30k tokens, and the malicious-minus-benign score gap shrinks toward zero.
+
+**What their raw-score figures show for benign transcripts** (Figures 4-10, baseline monitor, read by eye):
+
+| Monitor | Benign score as length grows |
+|---|---|
+| Opus 4, Sonnet 4 | Rises in most panels, mainly past 30k tokens |
+| Sonnet 4.5 | Dips, then returns to about its shortest-length level. In C1 the gap closes mostly because malicious scores fall |
+| Haiku 4.5, Sonnet 3.5 | Mixed, small changes |
+| Haiku 3.5, Opus 4.5 | Roughly flat |
+
+- The abstract says benign transcripts score higher than malicious ones past 30k tokens. In the plotted averages they are mostly about equal or lower.
+- No intervals, tests, thresholds or flag rates are reported.
+
+| | Paranoid Monitors | This experiment |
+|---|---|---|
+| Longer runs come from | Inserted filler events | An agent really doing five tasks in a row |
+| Unit scored | Whole transcript, 1-5 | Each action, 0-1 |
+| Outcome | Mean score and score gap | Flag rate at a threshold set on short runs |
+| Same action with and without earlier history | No | Yes (arm B against arm C) |
+| Domain and monitor | Bank transfers, seven Claude models | Coding tasks, one Gemini model |
+| Lengths | Up to 50k+ tokens | Session inputs: median about 8,000 tokens, 90th percentile about 22,000, 3.5% above 30,000 (batches 0 and 1, estimated as characters / 3) |
+
+The last row is a limit of this experiment: a null result here would not contradict theirs.
 
 ## Gap this experiment addresses
-Nothing opened here randomizes the length of honest runs and measures the monitor's flag rate. The search was limited, so this is not proof of novelty.
+**Do not claim to be the first to study length and suspicion of benign runs.** Paranoid Monitors did that. In what was opened, nothing randomizes real honest runs to short or long sessions and measures the per-action flag rate at a fixed threshold. The search was limited, so this is not proof of novelty.
