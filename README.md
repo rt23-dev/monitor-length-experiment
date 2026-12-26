@@ -2,7 +2,15 @@
 
 **Short answer:** in this small experiment, an AI agent's actions were flagged slightly more often when it did five tasks in a row than when it did one. **But that does not show that longer work makes monitors suspicious.** Average suspicion rose only after my own test setup had cut a task off partway.
 
-Analysis code and README were produced with Claude Code; the write-up is written separately by the author.
+*The idea and the method are mine. I used Claude Code to help write the code, the analysis and the documents, and I reviewed its work.*
+
+## Why this matters
+
+AI agents are being given longer jobs, with fewer people checking each step. One plan for keeping them safe is to have a second AI watch and raise an alarm when something looks wrong. **But an alarm tested on short jobs may not behave the same way on long ones.**
+
+Think of a car alarm that was only ever tested for five minutes. If it starts going off for no reason after an hour, people learn to ignore it, and then it's no use when someone really breaks in.
+
+So I tested it: does the alarm go off more when an honest agent simply works for longer? The answer turned out to have a twist. The clearest rise in suspicion came after my own setup had cut a task off without telling the agent or the monitor. That is a strong lead, not proof, but it points to a real risk: **an honest agent may look suspicious because of how the system around it is built.** Anyone testing these alarms should check for that, or they may blame the wrong thing.
 
 ## The question
 
