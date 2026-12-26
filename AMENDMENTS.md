@@ -32,3 +32,17 @@ No main-run data exists and no monitor score or flag rate has been looked at. Al
 `data/design.json` was regenerated with 4 repeats (same seed, same task split) and committed before the main run; the registered version is in commit 3d35bf8.
 
 **Scoring details fixed now** (`scripts/score_monitor.py`): failed calls wait 1 then 5 minutes before the next try. If three inputs in a row fail, or a request is refused, scoring stops and is resumed later, so an outage does not use up tries.
+
+## 2026-12-26: IN FORCE, scoring moved to the paid tier, approved by the author
+
+Made during scoring, after 251 of 8,763 inputs had been scored on the free tier. No score, flag rate or comparison had been looked at.
+
+| # | What | Before | Now | Why |
+|---|---|---|---|---|
+| 11 | Scoring speed and cost | Free tier, one call at a time, about 20 hours | **Paid tier**, 12 calls at a time, hard stop at $4.50 (`scripts/score_paid.py`) | The author chose to pay about $4 to finish the same day |
+
+- **Unchanged:** model, question, inputs, random order, retry rule, call cap of 13,000, and all analysis.
+- The first 251 scores are kept. They are the first 251 in the random order, so both tiers cover all arms.
+- The 50 drift inputs are scored after everything else has finished.
+- One call was refused (HTTP 402) when billing was switched on with no credit yet. It is in the log and counts as one of that input's three tries.
+- The project is therefore **not entirely free**, and the README must say so.
