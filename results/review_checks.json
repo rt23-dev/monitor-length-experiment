@@ -459,5 +459,25 @@
   "low": 0.004786262863421464,
   "median": 0.006503535117405451,
   "high": 0.021008649150566282
+ },
+ "B_flags_after_cut": {
+  "flags": 12,
+  "of_all_B_flags": 36,
+  "sessions": 8,
+  "sessions_returning_to_earlier_tasks": 4
+ },
+ "later_after_cut_only_without_returning_sessions": {
+  "B-A flag": {
+   "estimate": 0.002075237304124145,
+   "low": -0.006628443579898682,
+   "high": 0.010778918188146972,
+   "p": 0.6349669305184276
+  },
+  "B-A log-odds": {
+   "estimate": 0.5035746078078205,
+   "low": 0.3663965823778335,
+   "high": 0.6407526332378075,
+   "p": 1.5048386980964779e-09
+  }
  }
 }

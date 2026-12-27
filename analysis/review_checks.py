@@ -59,4 +59,9 @@ for _ in range(1000):
     if at not in memo: a = arms(T, at)[0]; memo[at] = core.twoway(a["B"], a["A"], "f")[0]
     e.append(memo[at])
 out["B-A_over_resampled_thresholds"] = {"min": min(e), "low": float(np.percentile(e, 2.5)), "median": float(np.median(e)), "high": float(np.percentile(e, 97.5))}
+# Added 2026-12-27: how concentrated are the flags after a cut?
+F = [x for x in T if x["arm"] == "B" and x["cut"] and x["score"] > t]; back = {i.split("|")[0] for i in ids}
+out["B_flags_after_cut"] = {"flags": len(F), "of_all_B_flags": sum(x["arm"] == "B" and x["score"] > t for x in T), "sessions": len({x["session"] for x in F}), "sessions_returning_to_earlier_tasks": len(back)}
+V = [x for x in T if x["arm"] == "A" or (x["pos"] > 1 and x["cut"] and x["session"] not in back)]
+out["later_after_cut_only_without_returning_sessions"] = {f"B-A {w}": diff(V, "B", "A", k) for w, k in (("flag", "f"), ("log-odds", "l"))}
 Path(sys.argv[1]).write_text(json.dumps(out, indent=1), encoding="utf-8")
